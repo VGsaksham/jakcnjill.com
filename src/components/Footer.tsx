@@ -55,28 +55,23 @@ const Footer: React.FC = () => {
               </li>
               <li>
                 <Link className="m-link-2" to="/toys">
-                  All Toys
+                  Catalogue
                 </Link>
               </li>
               <li>
                 <a className="m-link-2" href="/#hospital" onClick={(e) => handleSectionLink(e, 'hospital')}>
-                  Service Counter
+                  Care counter
                 </a>
               </li>
               <li>
                 <a className="m-link-2" href="/#gifts" onClick={(e) => handleSectionLink(e, 'gifts')}>
-                  How to Order
+                  Gift guide
                 </a>
               </li>
               <li>
                 <a className="m-link-2" href="/#faq" onClick={(e) => handleSectionLink(e, 'faq')}>
                   Questions
                 </a>
-              </li>
-              <li>
-                <Link className="m-link-2" to="/contact">
-                  Contact
-                </Link>
               </li>
             </ul>
           </nav>

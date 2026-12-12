@@ -157,11 +157,6 @@ const Header: React.FC = () => {
             </a>
           </li>
           <li>
-            <a className="m-link-2" href="/#featured" onClick={(e) => handleSectionLink(e, 'featured')}>
-              Featured
-            </a>
-          </li>
-          <li>
             <Link
               className="m-link-2"
               to="/toys"
@@ -172,22 +167,18 @@ const Header: React.FC = () => {
                 }
               }}
             >
-              All Toys
+              Catalogue
             </Link>
           </li>
           <li>
-            <Link
-              className="m-link-2"
-              to="/about"
-              onClick={() => {
-                if (open) {
-                  setOpen(false);
-                  window.motion8bWheel?.start();
-                }
-              }}
-            >
-              About
-            </Link>
+            <a className="m-link-2" href="/#squad" onClick={(e) => handleSectionLink(e, 'squad')}>
+              Favourites
+            </a>
+          </li>
+          <li>
+            <a className="m-link-2" href="/#hospital" onClick={(e) => handleSectionLink(e, 'hospital')}>
+              Care counter
+            </a>
           </li>
           <li>
             <a className="m-link-2" href="/#contact" onClick={(e) => handleSectionLink(e, 'contact')}>

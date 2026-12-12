@@ -1,74 +1,69 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Helmet } from '@dr.pogodin/react-helmet';
 import { toys, categories, Toy } from '../data/toys';
 import { initMotion8b } from '../lib/motion8b';
 
-const getRandomProducts = (): Toy[] => {
-  const shuffled = [...toys].sort(() => 0.5 - Math.random());
-  return shuffled.slice(0, 8);
+const getCatalogSample = (categoryId: string): Toy[] => {
+  const pool = categoryId === 'all' ? toys : toys.filter((t) => t.category === categoryId);
+  return [...pool].sort(() => 0.5 - Math.random()).slice(0, 8);
 };
 
-const SQUAD_PICKS = [
+const SPOTLIGHT_CARDS = [
   {
-    id: 80,
-    age: 'Age 4–12',
-    name: 'Electric Jeep',
-    img: '/img/jeep/img (49).jpeg',
-    w: 1500,
-    h: 1500,
-    role: 'Cars & Rideables',
-    note: '“Remote control, LED headlights & built-in music system.”',
-    contain: true
-  },
-  {
-    id: 27,
-    age: 'Age 6–12',
-    name: 'PL6644 Lamborg',
-    img: '/img/bikes/img18.jpg',
-    w: 2752,
-    h: 2752,
-    role: 'Bikes & Rideables',
-    note: '“Sports styling, training wheels & battery-powered ride.”',
-    contain: true
-  },
-  {
-    id: 102,
-    age: 'Age 1–4',
-    name: 'Safari Cruz',
-    img: '/img/baby/safari_cruz_baby_ride_on.jpg',
-    w: 1500,
-    h: 1500,
-    role: 'Baby Products',
-    note: '“Wide wheels and easy-grip steering for toddlers.”',
-    contain: true
-  },
-  {
-    id: 25,
-    age: 'Age 6–12',
-    name: 'Vespa Classic',
-    img: '/img/bikes/img13.jpg',
-    w: 1500,
-    h: 1500,
-    role: 'Bikes & Rideables',
-    note: '“Classic scooter design with MP3/USB music & LED lights.”',
-    contain: true
-  },
-  {
-    id: 132,
-    age: '0–6 mos',
-    name: 'Roomie Glide',
-    img: '/img/test_baby/roomie glide1.png',
+    to: '/toy/2',
+    age: 'Age 6+',
+    name: 'KP-906 Jeep',
+    img: '/img/jeep/img35.jpg',
     w: 308,
-    h: 257,
+    h: 308,
+    role: 'Cars & Rideables',
+    quote: '“LED headlights, music system and 50m remote range.”'
+  },
+  {
+    to: '/toy/27',
+    age: 'Age 6–12',
+    name: 'Sports Bike',
+    img: '/img/editorial-bike.jpg',
+    w: 1024,
+    h: 1024,
+    role: 'Bikes & Rideables',
+    quote: '“Battery powered with sleek styling and training wheels.”'
+  },
+  {
+    to: '/toy/132',
+    age: '0–6 mos',
+    name: 'Nursery Gear',
+    img: '/img/editorial-baby.jpg',
+    w: 1024,
+    h: 1024,
     role: 'Baby Products',
-    note: '“Smooth bedside glide with breathable mesh and adjustable height.”',
-    contain: true
+    quote: '“Co-sleeper cradles, rockers and soft companions.”'
+  },
+  {
+    to: '/toy/94',
+    age: 'Age 1–3',
+    name: '360° Walker',
+    img: '/img/baby/babywalker(1).jpeg',
+    w: 1600,
+    h: 1600,
+    role: 'Toddler Gear',
+    quote: '“Adjustable seat height with safe smooth-rolling wheels.”'
+  },
+  {
+    to: '/toys',
+    age: 'All ages',
+    name: 'Play Sets',
+    img: 'https://images.unsplash.com/photo-1583156944293-8951639522fc?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8a2lkcyUyMGNyYWZ0JTIwc3VwcGxpZXN8ZW58MXwyfHx8MTc5MTQxNDQ2NHww&ixlib=rb-4.1.0&auto=format&fit=crop&w=570&q=60',
+    w: 3456,
+    h: 3456,
+    role: 'Craft & Play',
+    quote: '“Bright colours and sturdy builds ready for daily play.”'
   }
 ];
 
 const TILE_COORDS = [
-  { c: 0, r: 0, last: false, alt: 'A boy and girl smiling while building colourful toy block towers together' },
+  { c: 0, r: 0, last: false, alt: 'A bright red and black kids 4x4 electric ride-on jeep parked on a sunny patio' },
   { c: 1, r: 0, last: false, alt: '' },
   { c: 2, r: 0, last: false, alt: '' },
   { c: 0, r: 1, last: false, alt: '' },
@@ -80,9 +75,15 @@ const TILE_COORDS = [
 ];
 
 const Home: React.FC = () => {
-  const [featuredProducts, setFeaturedProducts] = useState<Toy[]>(() => getRandomProducts());
+  const [activeCat, setActiveCat] = useState<string>('all');
+  const [catalogPicks, setCatalogPicks] = useState<Toy[]>(() => getCatalogSample('all'));
   const [contactForm, setContactForm] = useState({ name: '', email: '', message: '' });
   const [contactSent, setContactSent] = useState(false);
+
+  const visibleCategories = useMemo(
+    () => categories.filter((c) => toys.some((t) => t.category === c.id)),
+    []
+  );
 
   // Initialize 8B scroll-driven measurement & motion observers on Home
   useEffect(() => {
@@ -90,16 +91,17 @@ const Home: React.FC = () => {
     return cleanup;
   }, []);
 
-  // Refresh featured products every 10 minutes, matching original behavior
+  // Refresh featured products every 10 minutes, matching original Home behavior
   useEffect(() => {
     const interval = setInterval(() => {
-      setFeaturedProducts(getRandomProducts());
+      setCatalogPicks(getCatalogSample(activeCat));
     }, 10 * 60 * 1000);
     return () => clearInterval(interval);
-  }, []);
+  }, [activeCat]);
 
-  const handleShuffle = () => {
-    setFeaturedProducts(getRandomProducts());
+  const handleCategoryTab = (catId: string) => {
+    setActiveCat(catId);
+    setCatalogPicks(getCatalogSample(catId));
   };
 
   const handleContactSubmit = (e: React.FormEvent) => {
@@ -107,26 +109,15 @@ const Home: React.FC = () => {
     setContactSent(true);
   };
 
-  const openWhatsAppInquiry = () => {
-    const text = `Hi Jakc & Jill Toys! Name: ${contactForm.name || 'Visitor'} (${contactForm.email || 'no email'}). Message: ${contactForm.message || 'Interested in your toys.'}`;
-    window.open(`https://wa.me/919876543210?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer');
-  };
-
   return (
     <>
       <Helmet>
-        <title>Jakc &amp; Jill Toys — Kids Toys, Electric Jeeps, Bikes &amp; Baby Gear in Ludhiana</title>
+        <title>Jakc &amp; Jill — a toy shop for curious kids, Ludhiana</title>
         <meta
           name="description"
-          content="Welcome to Jakc & Jill Toys in Ludhiana, Punjab. Discover 4x4 electric jeeps, kids sports bikes, baby cradles, walkers and more. Open daily 9AM to 9PM."
+          content="Jakc & Jill Toys in Ludhiana. Electric 4x4 jeeps, kids sports bikes, baby gear, cradles and playful gifts. Open daily 9AM to 9PM."
         />
         <link rel="canonical" href="https://jakcnjill.com/" />
-        <meta property="og:title" content="Jakc & Jill Toys — Best Kids Toys Store in Ludhiana, Punjab" />
-        <meta
-          property="og:description"
-          content="Explore electric jeeps, kids bikes, baby gear and educational toys at Jakc & Jill Toys in Ludhiana, Punjab."
-        />
-        <meta property="og:url" content="https://jakcnjill.com/" />
       </Helmet>
 
       {/* opening: held screen with shop promise, CTAs and 3x3 photo puzzle */}
@@ -141,20 +132,20 @@ const Home: React.FC = () => {
                 />
               </svg>
               <h1 id="opening-title" className="m-text-3 op-two__title">
-                Toys built for big grins and everyday adventures.
+                Built for big grins, built to survive real play.
               </h1>
               <p className="m-text-4 op-two__lead">
-                Jakc &amp; Jill Toys in Ludhiana, Punjab brings together 4×4 electric jeeps, kids sports bikes, baby
-                gear, cradles and walkers — ready to explore online or see in person every day from 9 AM to 9 PM.
+                From electric 4&times;4 jeeps and kids sports bikes to soft baby cradles — everything in our Ludhiana
+                shop is picked for safe, lasting fun.
               </p>
               <div className="op-two__cta">
                 <Link className="m-btn" to="/toys">
                   <span className="m-btn__label">
-                    <span className="m-btn__text">Browse all toys</span>
+                    <span className="m-btn__text">Browse catalogue</span>
                   </span>
                 </Link>
                 <a className="m-link" href="#contact">
-                  Visit Ludhiana store
+                  Plan a visit
                 </a>
               </div>
             </div>
@@ -168,10 +159,10 @@ const Home: React.FC = () => {
                   >
                     <img
                       fetchPriority={idx === 0 ? 'high' : undefined}
-                      src="/img/hero-toy.jpg"
+                      src="/img/editorial-jeep.jpg"
                       alt={tile.alt}
-                      width={1240}
-                      height={698}
+                      width={1024}
+                      height={1024}
                     />
                   </div>
                 ))}
@@ -181,16 +172,16 @@ const Home: React.FC = () => {
         </div>
       </section>
 
-      {/* shelves: horizontal scroll shelves linking directly into the filtered React toy catalog */}
+      {/* shelves: six shelf blocks matching template cadence with full-bleed photos */}
       <section id="shelves" data-8b-section="shelves" aria-labelledby="shelves-title">
         <div className="sh-view">
           <header className="sh-head u-wrap">
             <h2 id="shelves-title" className="m-text-3">
-              Shelved by how kids love to play
+              Shelved by the question, not the aisle
             </h2>
             <p className="m-text-4">
-              From remote-control 4×4 jeeps and battery bikes to newborn cradles and toddler walkers — pick a shelf to
-              browse our live catalog.
+              Kids don&apos;t shop by model code. They shop by what they want to drive, build or cuddle, so that&apos;s
+              how our shelves work.
             </p>
           </header>
           <div className="sh-track" data-8b-box="shelves-track@section">
@@ -202,13 +193,13 @@ const Home: React.FC = () => {
                     Cars &amp; Rideables
                   </Link>
                 </p>
-                <p className="m-text sh-ex">4×4 electric jeeps, remote-control SUVs and luxury ride-on cars.</p>
-                <figure className="sh-photo img-contain">
+                <p className="m-text sh-ex">4&times;4 electric jeeps, remote SUVs, LED headlights.</p>
+                <figure className="sh-photo">
                   <img
-                    src={encodeURI('/img/jeep/img (49).jpeg')}
-                    alt="Black Mercedes-style electric ride-on kids jeep"
-                    width={1500}
-                    height={1500}
+                    src="/img/jeep/img35.jpg"
+                    alt="KP-906 kids electric 4x4 jeep with glowing headlights"
+                    width={308}
+                    height={308}
                     loading="lazy"
                   />
                 </figure>
@@ -217,88 +208,88 @@ const Home: React.FC = () => {
                 <p className="m-text-7 sh-q">Ready for two wheels?</p>
                 <p className="sh-kind">
                   <Link to="/toys?category=bikes" className="m-badge-3" style={{ textDecoration: 'none' }}>
-                    Bikes &amp; Rideables
+                    Bikes &amp; Scooters
                   </Link>
                 </p>
-                <p className="m-text sh-ex">Battery sports bikes, classic scooters and cycles with training wheels.</p>
-                <figure className="sh-photo img-contain">
+                <p className="m-text sh-ex">Battery sports bikes, classic scooters, training wheels.</p>
+                <figure className="sh-photo">
                   <img
-                    src="/img/bikes/img18.jpg"
-                    alt="Orange sports-style battery-operated kids ride-on bike"
-                    width={2752}
-                    height={2752}
+                    src="/img/editorial-bike.jpg"
+                    alt="Colourful kids sports ride-on motorcycle on a sunlit patio"
+                    width={1024}
+                    height={1024}
                     loading="lazy"
                   />
                 </figure>
               </li>
               <li className="sh-item">
-                <p className="m-text-7 sh-q">Time for a nap or meal?</p>
+                <p className="m-text-7 sh-q">Time for a nap?</p>
                 <p className="sh-kind">
                   <Link to="/toys?category=baby" className="m-badge" style={{ textDecoration: 'none' }}>
-                    Baby Products
+                    Baby &amp; Nursery
                   </Link>
                 </p>
-                <p className="m-text sh-ex">Co-sleeper bassinets, travel cots, multi-position highchairs and bouncers.</p>
-                <figure className="sh-photo img-contain">
+                <p className="m-text sh-ex">Rocking cradles, travel cots, strollers and walkers.</p>
+                <figure className="sh-photo">
                   <img
-                    src={encodeURI('/img/baby/royalrise_highchair(1).jpeg')}
-                    alt="Multi-position adjustable baby highchair"
-                    width={1280}
-                    height={1280}
+                    src="/img/editorial-baby.jpg"
+                    alt="Sunlit nursery corner with wooden rocking cradle, plush toys and ride-on car"
+                    width={1024}
+                    height={1024}
                     loading="lazy"
                   />
                 </figure>
               </li>
               <li className="sh-item">
-                <p className="m-text-7 sh-q">First wheels indoors?</p>
+                <p className="m-text-7 sh-q">How high can it go?</p>
                 <p className="sh-kind">
-                  <Link to="/toys?category=baby" className="m-badge-4" style={{ textDecoration: 'none' }}>
-                    Toddler Ride-Ons
+                  <Link to="/toys" className="m-badge-4" style={{ textDecoration: 'none' }}>
+                    Building
                   </Link>
                 </p>
-                <p className="m-text sh-ex">Push ride-on cars, 360° baby walkers and sturdy early-years seats.</p>
-                <figure className="sh-photo img-contain">
+                <p className="m-text sh-ex">Wooden blocks, stacking towers and colourful bricks.</p>
+                <figure className="sh-photo">
                   <img
-                    src="/img/baby/safari_cruz_baby_ride_on.jpg"
-                    alt="Blue and lime toddler safari ride-on car"
-                    width={1500}
-                    height={1500}
+                    src="https://images.unsplash.com/photo-1762102369311-666bd62eb3d8?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8d29vZGVuJTIwYnVpbGRpbmclMjBibG9ja3N8ZW58MXwyfHx8MTc5MTQxNDQ2MXww&ixlib=rb-4.1.0&auto=format&fit=crop&w=570&q=60"
+                    alt="Wooden cubes, cones and balls balanced in a tall tower"
+                    width={2560}
+                    height={2560}
                     loading="lazy"
                   />
                 </figure>
               </li>
               <li className="sh-item">
-                <p className="m-text-7 sh-q">Lights, horn &amp; music?</p>
+                <p className="m-text-7 sh-q">What&apos;s this button do?</p>
                 <p className="sh-kind">
-                  <Link to="/toys?category=bikes" className="m-badge-2" style={{ textDecoration: 'none' }}>
-                    Scooters &amp; LEDs
+                  <Link to="/toys" className="m-badge-2" style={{ textDecoration: 'none' }}>
+                    Lights &amp; Sounds
                   </Link>
                 </p>
-                <p className="m-text sh-ex">USB music players, glowing wheels and rechargeable battery cruisers.</p>
-                <figure className="sh-photo img-contain">
+                <p className="m-text sh-ex">Tin walkers, music players, anything with a switch.</p>
+                <figure className="sh-photo">
                   <img
-                    src="/img/bikes/img13.jpg"
-                    alt="Red Vespa-style kids electric scooter"
-                    width={1500}
-                    height={1500}
+                    src="https://images.unsplash.com/photo-1680714794307-f74f962391d9?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8OXx8dG95JTIwcm9ib3R8ZW58MXwyfHx8MTc5MTQxNDQ2NXww&ixlib=rb-4.1.0&auto=format&fit=crop&w=570&q=60"
+                    alt="A red tin robot toy with an antenna on its head"
+                    width={3200}
+                    height={3381}
                     loading="lazy"
                   />
                 </figure>
               </li>
               <li className="sh-item">
-                <p className="m-text-7 sh-q">Want to see everything?</p>
+                <p className="m-text-7 sh-q">Who wants a cuddle?</p>
                 <p className="sh-kind">
                   <Link to="/toys" className="m-badge-3" style={{ textDecoration: 'none' }}>
-                    Full Catalog
+                    Soft toys
                   </Link>
                 </p>
-                <p className="m-text sh-ex">Browse all {toys.length} toys with search, age tags and category filters.</p>
-                <figure className="sh-photo img-contain">
+                <p className="m-text sh-ex">Octopuses, bears, bunnies and soft rattles.</p>
+                <figure className="sh-photo">
                   <img
-                    src={encodeURI('/img/jeep/img (51).jpeg')}
-                    alt="White off-road electric ride-on jeep with roof lights"
-                    width={1500}
-                    height={1500}
+                    src="https://images.unsplash.com/photo-1671043119167-d1b8f88a88c6?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8cGx1c2glMjB0b3l8ZW58MXwyfHx8MTc5MTQxNDQ2NXww&ixlib=rb-4.1.0&auto=format&fit=crop&w=570&q=60"
+                    alt="A smiling red plush octopus sitting on a table"
+                    width={2252}
+                    height={2251}
                     loading="lazy"
                   />
                 </figure>
@@ -308,50 +299,75 @@ const Home: React.FC = () => {
         </div>
       </section>
 
-      {/* featured: preserves original Home.tsx dynamic random loading from src/data/toys.ts */}
-      <section id="featured" data-8b-section="featured" aria-labelledby="featured-title">
+      {/* catalogue: interactive live catalogue loaded from src/data/toys.ts */}
+      <section id="catalogue" data-8b-section="catalogue" aria-labelledby="catalogue-title">
         <div className="u-wrap">
-          <header className="ft-head">
-            <div>
-              <h2 id="featured-title" className="m-text-3">
-                Featured from our shelves
-              </h2>
-              <div className="ft-head-actions">
-                <button type="button" className="m-btn-2" onClick={handleShuffle}>
-                  <span className="m-btn-2__label">
-                    <span className="m-btn-2__text">Shuffle picks</span>
-                  </span>
-                </button>
-                <Link className="m-link" to="/toys">
-                  View all {toys.length} toys
-                </Link>
-              </div>
-            </div>
+          <header className="ct-head">
+            <h2 id="catalogue-title" className="m-text-3">
+              The toy catalogue
+            </h2>
             <p className="m-text-4">
-              Eight picks pulled live from our catalog and refreshed automatically every 10 minutes. Click any toy to
-              check specs, photos and WhatsApp availability.
+              Live from our shelves — filter by category or open the full {toys.length}-item catalogue for search and
+              photos.
             </p>
           </header>
 
-          <div className="ft-grid">
-            {featuredProducts.map((product) => {
+          <div className="cat-bar">
+            <div className="cat-pills" role="tablist" aria-label="Filter catalogue by category">
+              <button
+                type="button"
+                className={`cat-pill${activeCat === 'all' ? ' is-active' : ''}`}
+                onClick={() => handleCategoryTab('all')}
+              >
+                All ({toys.length})
+              </button>
+              {visibleCategories.map((cat) => (
+                <button
+                  key={cat.id}
+                  type="button"
+                  className={`cat-pill${activeCat === cat.id ? ' is-active' : ''}`}
+                  onClick={() => handleCategoryTab(cat.id)}
+                >
+                  {cat.name}
+                </button>
+              ))}
+            </div>
+            <div className="cat-actions">
+              <button
+                type="button"
+                className="m-link"
+                style={{ background: 'none', border: 0, cursor: 'pointer', padding: 0 }}
+                onClick={() => setCatalogPicks(getCatalogSample(activeCat))}
+              >
+                Shuffle picks
+              </button>
+              <Link className="m-btn-2" to="/toys">
+                <span className="m-btn-2__label">
+                  <span className="m-btn-2__text">Open full catalogue</span>
+                </span>
+              </Link>
+            </div>
+          </div>
+
+          <div className="cat-grid">
+            {catalogPicks.map((product) => {
               const cat = categories.find((c) => c.id === product.category);
               return (
-                <article key={product.id} className="ft-card">
-                  <div className="ft-card__photo">
+                <article key={product.id} className="cat-card">
+                  <div className="cat-card__photo">
                     <img src={encodeURI(product.image)} alt={product.name} loading="lazy" />
                   </div>
-                  <div className="ft-card__meta">
+                  <div className="cat-card__meta">
                     <span className="m-badge-3">{cat?.name || product.category}</span>
                     <span className="m-text-5">{product.age}</span>
                   </div>
-                  <h3 className="m-text-7 ft-card__title">{product.name}</h3>
+                  <h3 className="m-text-7 cat-card__title">{product.name}</h3>
                   {product.showPrice && (
-                    <p className="m-text ft-card__price">Rs. {product.price.toLocaleString()}</p>
+                    <p className="m-text cat-card__price">Rs. {product.price.toLocaleString()}</p>
                   )}
-                  <Link to={`/toy/${product.id}`} className="m-btn-2 ft-card__cta">
+                  <Link to={`/toy/${product.id}`} className="m-btn-2 cat-card__cta">
                     <span className="m-btn-2__label">
-                      <span className="m-btn-2__text">View details</span>
+                      <span className="m-btn-2__text">View toy</span>
                     </span>
                   </Link>
                 </article>
@@ -361,45 +377,38 @@ const Home: React.FC = () => {
         </div>
       </section>
 
-      {/* squad: 5 notched spotlight cards featuring real products across age groups from toys.ts */}
+      {/* squad: five trading cards fanned out on scroll */}
       <section id="squad" data-8b-section="squad" aria-labelledby="squad-title">
         <header className="sq-head u-wrap">
           <h2 id="squad-title" className="m-text-3">
-            Spotlight picks by age
+            Shelf favourites
           </h2>
           <p className="m-text-4">
-            Five real favourites from our Ludhiana shelves — from newborn bedside gliders to 4×4 electric jeeps and
-            sports bikes.
+            Five picks across every age group, from newborn cradles to 4&times;4 electric jeeps and sports bikes.
           </p>
         </header>
         <ul className="sq-deck u-wrap" data-8b-items data-8b-fixed="5" data-8b-box="squad-deck">
-          {SQUAD_PICKS.map((item) => (
-            <li key={item.id} className="sq-card" data-8b-box="squad-card">
+          {SPOTLIGHT_CARDS.map((card) => (
+            <li key={card.name} className="sq-card" data-8b-box="squad-card">
               <article className="sq-card__in u-notch">
-                <p className="u-notch__tab sq-age m-text-5">{item.age}</p>
+                <p className="u-notch__tab sq-age m-text-5">{card.age}</p>
                 <h3 className="m-text-7 sq-name">
-                  <Link to={`/toy/${item.id}`} style={{ textDecoration: 'none' }}>
-                    {item.name}
+                  <Link to={card.to} style={{ textDecoration: 'none' }}>
+                    {card.name}
                   </Link>
                 </h3>
-                <figure className={`sq-photo${item.contain ? ' img-contain' : ''}`}>
-                  <img
-                    src={encodeURI(item.img)}
-                    alt={item.name}
-                    width={item.w}
-                    height={item.h}
-                    loading="lazy"
-                  />
+                <figure className="sq-photo">
+                  <img src={encodeURI(card.img)} alt={card.name} width={card.w} height={card.h} loading="lazy" />
                 </figure>
-                <p className="m-text-5 sq-role">{item.role}</p>
-                <p className="m-text-6 sq-verdict">{item.note}</p>
+                <p className="m-text-5 sq-role">{card.role}</p>
+                <p className="m-text-6 sq-verdict">{card.quote}</p>
               </article>
             </li>
           ))}
         </ul>
       </section>
 
-      {/* hospital: in-store care, product guidance and WhatsApp support */}
+      {/* hospital: the care & setup counter */}
       <section id="hospital" data-8b-section="hospital" aria-labelledby="hospital-title">
         <div className="ho-grid u-wrap">
           <div className="ho-card m-surface-4">
@@ -410,63 +419,80 @@ const Home: React.FC = () => {
               />
             </svg>
             <h2 id="hospital-title" className="m-text-3 ho-title" data-8b-motion="slide">
-              In-store help &amp; care counter
+              The toy care counter
             </h2>
             <p className="m-text-4 ho-lead">
-              Need help setting up a remote-control jeep, checking a battery charger, or choosing the right size bike?
-              Visit our Ludhiana counter any day of the week.
+              Bring us the ride-on with a tired battery, the remote that needs pairing, or the bear with a loose seam.
+              Daily help at our store counter.
             </p>
-            <ul className="ho-tags" aria-label="In-store support services" data-8b-items>
-              <li data-8b-motion="tumble" style={{ '--r': '-5deg', '--tumble-rotate-from': '-5deg' } as React.CSSProperties} data-8b-enter="90%">
-                <span className="m-badge-3">Battery &amp; charger check</span>
+            <ul className="ho-tags" aria-label="Care counter services" data-8b-items>
+              <li
+                data-8b-motion="tumble"
+                style={{ '--r': '-5deg', '--tumble-rotate-from': '-5deg' } as React.CSSProperties}
+                data-8b-enter="90%"
+              >
+                <span className="m-badge-3">Battery check</span>
               </li>
-              <li data-8b-motion="tumble" style={{ '--r': '4deg', '--tumble-rotate-from': '11deg' } as React.CSSProperties} data-8b-enter="90%">
-                <span className="m-badge">Remote pairing help</span>
+              <li
+                data-8b-motion="tumble"
+                style={{ '--r': '4deg', '--tumble-rotate-from': '11deg' } as React.CSSProperties}
+                data-8b-enter="90%"
+              >
+                <span className="m-badge">Remote pairing</span>
               </li>
-              <li data-8b-motion="tumble" style={{ '--r': '-3deg', '--tumble-rotate-from': '-11deg' } as React.CSSProperties} data-8b-enter="90%">
-                <span className="m-badge-2">Safety &amp; age fitting</span>
+              <li
+                data-8b-motion="tumble"
+                style={{ '--r': '-3deg', '--tumble-rotate-from': '-11deg' } as React.CSSProperties}
+                data-8b-enter="90%"
+              >
+                <span className="m-badge-2">Wheels &amp; axles</span>
               </li>
-              <li data-8b-motion="tumble" style={{ '--r': '6deg', '--tumble-rotate-from': '17deg' } as React.CSSProperties} data-8b-enter="90%">
-                <span className="m-badge-4">In-store product demo</span>
+              <li
+                data-8b-motion="tumble"
+                style={{ '--r': '6deg', '--tumble-rotate-from': '17deg' } as React.CSSProperties}
+                data-8b-enter="90%"
+              >
+                <span className="m-badge-4">Age fitting</span>
               </li>
-              <li data-8b-motion="tumble" style={{ '--r': '-6deg', '--tumble-rotate-from': '-6deg' } as React.CSSProperties} data-8b-enter="90%">
-                <span className="m-badge">Ask on WhatsApp</span>
+              <li
+                data-8b-motion="tumble"
+                style={{ '--r': '-6deg', '--tumble-rotate-from': '-6deg' } as React.CSSProperties}
+                data-8b-enter="90%"
+              >
+                <span className="m-badge">In-store demo</span>
               </li>
             </ul>
-            <p className="m-text-6 ho-note">
-              Message us on WhatsApp or drop by the store for parts, sizing advice and live availability.
-            </p>
+            <p className="m-text-6 ho-note">Ask at the counter or call ahead for parts and sizing help.</p>
           </div>
-          <figure className="ho-photo img-contain">
+          <figure className="ho-photo">
             <img
-              src={encodeURI('/img/jeep/img (43).jpeg')}
-              alt="Police-themed Mercedes electric 4x4 kids jeep"
-              width={1500}
-              height={1500}
+              src="https://images.unsplash.com/photo-1769107294962-df3b0af7e782?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8dGVkZHklMjBiZWFyJTIwcmVwYWlyJTIwc2V3aW5nfGVufDF8MHx8fDE3OTE0MTQ1MDF8MA&ixlib=rb-4.1.0&auto=format&fit=crop&w=420&q=60"
+              alt="Hands repairing a red teddy bear with fresh cotton"
+              width={4608}
+              height={3072}
               loading="lazy"
             />
           </figure>
-          <figure className="ho-photo img-contain">
+          <figure className="ho-photo">
             <img
-              src="/img/bikes/img21.jpg"
-              alt="Red T3 kids electric sports bike with glowing wheels"
-              width={1788}
-              height={2000}
+              src="https://images.unsplash.com/photo-1767777230445-3ba39170835c?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8dGVkZHklMjBiZWFyJTIwcmVwYWlyJTIwc2V3aW5nfGVufDF8MHx8fDE3OTE0MTQ1MDF8MA&ixlib=rb-4.1.0&auto=format&fit=crop&w=420&q=60"
+              alt="A worn corduroy teddy bear resting on a table"
+              width={3984}
+              height={2656}
               loading="lazy"
             />
           </figure>
         </div>
       </section>
 
-      {/* tinker: four store highlights along the blue ribbon with the rolling orange ball */}
+      {/* tinker: four store corners strung on the blue ribbon */}
       <section id="tinker" data-8b-section="tinker" aria-labelledby="tinker-title">
         <header className="tk-head u-wrap">
           <h2 id="tinker-title" className="m-text-3">
-            Inside Jakc &amp; Jill Toys
+            Four corners of the shop
           </h2>
           <p className="m-text-4">
-            Open Monday to Sunday from 9 AM to 9 PM in Ludhiana — see our electric rideables, kids bikes and baby gear
-            up close before you decide.
+            Open every day from nine to nine. Come try the big wheelers, check the baby gear, or build something small.
           </p>
         </header>
         <div className="tk-run u-wrap" data-8b-box="tinker-run">
@@ -485,63 +511,63 @@ const Home: React.FC = () => {
                 <p className="u-notch__tab tk-date m-text-5">Ages 2–14</p>
                 <figure className="tk-photo">
                   <img
-                    src="/img/jeep/img35.jpg"
-                    alt="KP-906 electric jeep with LED headlights"
-                    width={308}
-                    height={308}
+                    src="/img/editorial-jeep.jpg"
+                    alt="Red 4x4 electric ride-on jeep"
+                    width={1024}
+                    height={1024}
                     loading="lazy"
                   />
                 </figure>
-                <h3 className="m-text-7 tk-title">4×4 electric jeeps</h3>
-                <p className="m-text tk-line">Parental remote control, self-driving mode, LED headlights and music.</p>
+                <h3 className="m-text-7 tk-title">Test-drive a 4&times;4</h3>
+                <p className="m-text tk-line">Remote control, music system and soft-start pedals.</p>
               </article>
             </li>
             <li className="tk-session">
               <article className="tk-card u-notch">
                 <p className="u-notch__tab tk-date m-text-5">Ages 6–12</p>
-                <figure className="tk-photo img-contain">
-                  <img
-                    src="/img/bikes/img23.jpg"
-                    alt="R3 Super red kids battery bike"
-                    width={1500}
-                    height={1123}
-                    loading="lazy"
-                  />
-                </figure>
-                <h3 className="m-text-7 tk-title">Kids sports bikes</h3>
-                <p className="m-text tk-line">Rechargeable battery bikes and classic scooters with sturdy support wheels.</p>
-              </article>
-            </li>
-            <li className="tk-session">
-              <article className="tk-card u-notch">
-                <p className="u-notch__tab tk-date m-text-5">0–36 mos</p>
-                <figure className="tk-photo img-contain">
-                  <img
-                    src={encodeURI('/img/test_baby/commuter change & snooze - linen gray1.png')}
-                    alt="Commuter change and snooze travel cot"
-                    width={345}
-                    height={360}
-                    loading="lazy"
-                  />
-                </figure>
-                <h3 className="m-text-7 tk-title">Baby cots &amp; strollers</h3>
-                <p className="m-text tk-line">Bedside bassinets, travel cots, compact strollers and convertible highchairs.</p>
-              </article>
-            </li>
-            <li className="tk-session">
-              <article className="tk-card u-notch">
-                <p className="u-notch__tab tk-date m-text-5">Mon – Sun</p>
                 <figure className="tk-photo">
                   <img
-                    src={encodeURI('/img/baby/babywalker(1).jpeg')}
-                    alt="Adjustable 360-degree baby walker"
-                    width={1600}
-                    height={1600}
+                    src="/img/editorial-bike.jpg"
+                    alt="Kids sports ride-on bike"
+                    width={1024}
+                    height={1024}
                     loading="lazy"
                   />
                 </figure>
-                <h3 className="m-text-7 tk-title">Visit or WhatsApp</h3>
-                <p className="m-text tk-line">See items in person in Ludhiana or request product photos on WhatsApp.</p>
+                <h3 className="m-text-7 tk-title">Pick your ride</h3>
+                <p className="m-text tk-line">Sports bikes and scooters sized for growing riders.</p>
+              </article>
+            </li>
+            <li className="tk-session">
+              <article className="tk-card u-notch">
+                <p className="u-notch__tab tk-date m-text-5">All ages</p>
+                <figure className="tk-photo">
+                  <img
+                    src="https://images.unsplash.com/photo-1590333626353-98887fe31d2c?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MXx8bWFyYmxlJTIwcnVuJTIwdG95fGVufDF8MHx8fDE3OTE0MTQ1MDN8MA&ixlib=rb-4.1.0&auto=format&fit=crop&w=480&q=60"
+                    alt="A green and red marble run with looping tracks"
+                    width={6000}
+                    height={4000}
+                    loading="lazy"
+                  />
+                </figure>
+                <h3 className="m-text-7 tk-title">Build &amp; tinker</h3>
+                <p className="m-text tk-line">Blocks, tracks and wooden kits made for busy hands.</p>
+              </article>
+            </li>
+            <li className="tk-session">
+              <article className="tk-card u-notch">
+                <p className="u-notch__tab tk-date m-text-5">0–3 yrs</p>
+                <figure className="tk-photo">
+                  <img
+                    src="/img/hero-toy.jpg"
+                    alt="Boy and girl building tall colourful toy towers"
+                    width={1240}
+                    height={698}
+                    loading="lazy"
+                  />
+                </figure>
+                <h3 className="m-text-7 tk-title">Play table corner</h3>
+                <p className="m-text tk-line">Try walkers, early-years toys and bright building blocks.</p>
               </article>
             </li>
           </ol>
@@ -549,26 +575,26 @@ const Home: React.FC = () => {
         </div>
       </section>
 
-      {/* swap: closer-look lens inspecting toy play details with 3 notes */}
+      {/* swap: magnifying lens section with 3 notes */}
       <section id="swap" data-8b-section="swap" aria-labelledby="swap-title">
         <div className="sw-grid u-wrap">
           <div className="sw-text">
             <h2 id="swap-title" className="m-text-3">
-              Safety, quality &amp; a closer look
+              Look close before you choose
             </h2>
             <p className="m-text-4">
-              Every toy in our Ludhiana store is chosen for safe materials, sturdy construction and clear age
-              recommendations — so you know what fits before you buy.
+              Every listing carries clear age guidance, safety features and real photos so nothing surprises you at the
+              door.
             </p>
-            <ul className="sw-rules" aria-label="Store commitments" data-8b-items>
+            <ul className="sw-rules" aria-label="Toy standards" data-8b-items>
               <li>
                 <span className="m-badge-2">Safety checked</span>
               </li>
               <li>
-                <span className="m-badge-3">Clear age ranges</span>
+                <span className="m-badge-3">Real photos</span>
               </li>
               <li>
-                <span className="m-badge">See in store</span>
+                <span className="m-badge">Age tagged</span>
               </li>
             </ul>
             <svg
@@ -598,26 +624,32 @@ const Home: React.FC = () => {
           <figure className="sw-figure">
             <div className="sw-frame" style={{ '--lx': 46, '--ly': 58 } as React.CSSProperties}>
               <img
-                src="/img/hero-toy.jpg"
-                alt="Children building colourful block towers at play"
-                width={1240}
-                height={698}
+                src="https://images.unsplash.com/photo-1561584297-91718347e42d?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8Ym94JTIwb2YlMjBvbGQlMjB0b3lzfGVufDF8MHx8fDE3OTE0MTQ1MDR8MA&ixlib=rb-4.1.0&auto=format&fit=crop&w=1390&q=60"
+                alt="A table crowded with toy cars, a pink coach, a tin airliner and small figures"
+                width={5328}
+                height={4000}
                 loading="lazy"
               />
               <div className="sw-lens" aria-hidden="true">
-                <img src="/img/hero-toy.jpg" alt="" width={1240} height={698} loading="lazy" />
+                <img
+                  src="https://images.unsplash.com/photo-1561584297-91718347e42d?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8Ym94JTIwb2YlMjBvbGQlMjB0b3lzfGVufDF8MHx8fDE3OTE0MTQ1MDR8MA&ixlib=rb-4.1.0&auto=format&fit=crop&w=1390&q=60"
+                  alt=""
+                  width={5328}
+                  height={4000}
+                  loading="lazy"
+                />
               </div>
             </div>
             <figcaption>
               <ol className="sw-notes" data-8b-items data-8b-fixed="3">
                 <li className="m-text" data-x="31" data-y="40">
-                  Age guidance on every listing, from 0–6 month bassinets to 2–14 year rideables.
+                  Classic ride-ons and push cars built for steady indoor floors and gardens.
                 </li>
                 <li className="m-text" data-x="83" data-y="69">
-                  Multiple angle photos and zoom previews on every product page before you visit.
+                  Small figures, walkers and nursery staples checked for smooth edges.
                 </li>
                 <li className="m-text" data-x="46" data-y="58">
-                  Direct WhatsApp inquiries with product link and photo prefilled in one tap.
+                  Zoom any toy photo in our catalogue or ask us for a closer snap on WhatsApp.
                 </li>
               </ol>
             </figcaption>
@@ -625,7 +657,7 @@ const Home: React.FC = () => {
         </div>
       </section>
 
-      {/* gifts: 3-step guide to picking and ordering gifts via catalog + WhatsApp */}
+      {/* gifts: 3-step guide on candy pink card */}
       <section id="gifts" data-8b-section="gifts" aria-labelledby="gifts-title">
         <div className="gf-card m-surface-2 u-wrap" data-8b-box="gifts-card">
           <svg className="gf-burst" data-8b-box="gifts-burst" viewBox="0 0 200 200" aria-hidden="true">
@@ -634,58 +666,56 @@ const Home: React.FC = () => {
               points="100.0,0.0 114.7,35.7 143.4,9.9 141.2,48.4 178.2,37.7 159.5,71.4 197.5,77.7 166.0,100.0 197.5,122.3 159.5,128.6 178.2,162.3 141.2,151.6 143.4,190.1 114.7,164.3 100.0,200.0 85.3,164.3 56.6,190.1 58.8,151.6 21.8,162.3 40.5,128.6 2.5,122.3 34.0,100.0 2.5,77.7 40.5,71.4 21.8,37.7 58.8,48.4 56.6,9.9 85.3,35.7"
             />
           </svg>
-          <p className="gf-sticker m-text-5">Ask on WhatsApp · 9AM–9PM</p>
+          <p className="gf-sticker m-text-5">Open daily 9 AM – 9 PM</p>
           <div className="gf-text">
             <h2 id="gifts-title" className="m-text-3">
-              Finding the right gift made easy
+              Birthday gifts that actually fit
             </h2>
             <p className="m-text-4">
-              Browse the full collection by age or category, message our team on WhatsApp for pricing and stock, then
-              visit our Ludhiana store.
+              Pick from our online catalogue, ask us by phone or WhatsApp, and see the toy in store before the party.
             </p>
             <ol className="gf-steps" data-8b-items>
               <li>
                 <span className="gf-num m-text-7">1</span>
                 <p className="m-text">
-                  <strong>Browse.</strong> Filter by Cars &amp; Rideables, Bikes, or Baby Products in our catalog.
+                  <strong>Pick.</strong> Wander the shelves or filter our catalogue by age and category.
                 </p>
               </li>
               <li>
                 <span className="gf-num m-text-7">2</span>
                 <p className="m-text">
-                  <strong>Message.</strong> Tap &ldquo;Get Product&rdquo; on any toy to send its link directly on
-                  WhatsApp.
+                  <strong>Check.</strong> Tap &ldquo;Get Product&rdquo; on any toy to confirm stock and pricing.
                 </p>
               </li>
               <li>
                 <span className="gf-num m-text-7">3</span>
                 <p className="m-text">
-                  <strong>Visit.</strong> Come see the toy in person in Ludhiana, open Monday to Sunday 9 AM – 9 PM.
+                  <strong>Collect.</strong> Drop by Ludhiana any day of the week to pick it up.
                 </p>
               </li>
             </ol>
             <Link className="m-btn-2" to="/toys">
               <span className="m-btn-2__label">
-                <span className="m-btn-2__text">Explore the catalog</span>
+                <span className="m-btn-2__text">Open catalogue</span>
               </span>
             </Link>
           </div>
           <div className="gf-photos">
-            <figure className="gf-photo gf-photo--1 img-contain">
+            <figure className="gf-photo gf-photo--1">
               <img
-                src="/img/jeep/img36.jpg"
-                alt="Mercedes-style red electric ride-on jeep"
-                width={308}
-                height={308}
+                src="https://images.unsplash.com/photo-1595481197464-eddddfe2624c?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8d3JhcHBlZCUyMGdpZnRzJTIwY29sb3JmdWwlMjBwYXBlcnxlbnwxfDB8fHwxNzkxNDE0NTA1fDA&ixlib=rb-4.1.0&auto=format&fit=crop&w=590&q=60"
+                alt="Rolls of brightly patterned wrapping paper standing side by side"
+                width={4240}
+                height={2384}
                 loading="lazy"
               />
             </figure>
-            <figure className="gf-photo gf-photo--2 img-contain">
+            <figure className="gf-photo gf-photo--2">
               <img
-                src="/img/bikes/img17.jpg"
-                alt="Kids sports electric bike"
-                width={2528}
-                height={2536}
+                src="https://images.unsplash.com/photo-1667864811044-b0bcd9ed4a46?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8d3JhcHBlZCUyMGdpZnRzJTIwY29sb3JmdWwlMjBwYXBlcnxlbnwxfDB8fHwxNzkxNDE0NTA1fDA&ixlib=rb-4.1.0&auto=format&fit=crop&w=400&q=60"
+                alt="A pink gift bag stuffed with tissue paper next to a starry box"
+                width={4649}
+                height={3486}
                 loading="lazy"
               />
             </figure>
@@ -693,15 +723,15 @@ const Home: React.FC = () => {
         </div>
       </section>
 
-      {/* shop: Ludhiana storefront shutters, address & opening hours */}
+      {/* shop: shopfront behind 4 shutters, address & hours */}
       <section id="shop" data-8b-section="shop" aria-labelledby="shop-title">
         <div className="sp-grid u-wrap">
           <figure className="sp-front">
             <img
-              src="/img/hero-toy.jpg"
-              alt="Children playing with colourful building blocks at Jakc & Jill Toys"
-              width={1240}
-              height={698}
+              src="https://images.unsplash.com/photo-1761396742176-b6a5f17f9620?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8dG95JTIwc3RvcmUlMjB3aW5kb3d8ZW58MXwwfHx8MTc5MTQxNDUwMXww&ixlib=rb-4.1.0&auto=format&fit=crop&w=900&q=60"
+              alt="A bright toy shop window display"
+              width={4288}
+              height={2848}
               loading="lazy"
             />
             <span className="sp-shutters" aria-hidden="true">
@@ -716,8 +746,7 @@ const Home: React.FC = () => {
               Ludhiana, Punjab 141001
             </h2>
             <p className="m-text-4">
-              Serving families across Ludhiana and Punjab with electric jeeps, kids bikes, baby gear and educational
-              toys.
+              Electric jeeps, kids bikes and baby gear under one roof — serving families across Punjab.
             </p>
             <a
               className="m-btn-2"
@@ -734,62 +763,60 @@ const Home: React.FC = () => {
             <h3 className="m-text-7">Opening hours</h3>
             <dl className="sp-times">
               <div>
-                <dt className="m-text-5">Monday to Sunday</dt>
-                <dd className="m-text">9:00 AM – 9:00 PM IST</dd>
+                <dt className="m-text-5">Monday to Friday</dt>
+                <dd className="m-text">9:00 AM – 9:00 PM</dd>
               </div>
               <div>
-                <dt className="m-text-5">WhatsApp &amp; Phone</dt>
-                <dd className="m-text">+91-98765-43210</dd>
+                <dt className="m-text-5">Saturday</dt>
+                <dd className="m-text">9:00 AM – 9:00 PM</dd>
               </div>
               <div>
-                <dt className="m-text-5">Location</dt>
-                <dd className="m-text">Ludhiana, Punjab, India</dd>
+                <dt className="m-text-5">Sunday</dt>
+                <dd className="m-text">9:00 AM – 9:00 PM</dd>
               </div>
             </dl>
           </div>
-          <figure className="sp-ducks img-contain">
+          <figure className="sp-ducks">
             <img
-              src="/img/bikes/img14.jpg"
-              alt="Classic kids electric scooter on display"
-              width={1500}
-              height={1500}
+              src="https://images.unsplash.com/photo-1760888330937-d24ee083878c?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8dG95JTIwc3RvcmUlMjB3aW5kb3d8ZW58MXwwfHx8MTc5MTQxNDUwMXww&ixlib=rb-4.1.0&auto=format&fit=crop&w=740&q=60"
+              alt="Rows of yellow rubber ducks lined up on shelves"
+              width={4032}
+              height={2268}
               loading="lazy"
             />
           </figure>
         </div>
       </section>
 
-      {/* faq: native details elements with real store information */}
+      {/* faq: five crisp Q&As */}
       <section id="faq" data-8b-section="faq" aria-labelledby="faq-title">
         <div className="fq-grid u-wrap">
           <div className="fq-head">
             <h2 id="faq-title" className="m-text-3" data-8b-motion="slide">
-              Questions parents ask
+              Questions grown-ups ask
             </h2>
             <p className="m-text-4" data-8b-motion="slide">
-              Everything you need to know about visiting our Ludhiana store, payment options and checking product
-              availability.
+              Kids mostly ask which jeep goes fastest. Come in and test the horn.
             </p>
           </div>
           <div className="fq-list" data-8b-items>
             <details>
               <summary>
-                <span className="m-text-7 fq-q">Where is Jakc &amp; Jill Toys located?</span>
+                <span className="m-text-7 fq-q">Can we see the toys in person?</span>
                 <span className="fq-icon" aria-hidden="true"></span>
               </summary>
               <p className="m-text fq-a">
-                Our physical store is in Ludhiana, Punjab (141001), India. We are open Monday through Sunday from 9:00
-                AM to 9:00 PM IST so you can see our collection in person.
+                Yes. Visit our store in Ludhiana, Punjab any day of the week between 9:00 AM and 9:00 PM IST.
               </p>
             </details>
             <details>
               <summary>
-                <span className="m-text-7 fq-q">How do I check stock or pricing for a toy?</span>
+                <span className="m-text-7 fq-q">How do I check stock or pricing?</span>
                 <span className="fq-icon" aria-hidden="true"></span>
               </summary>
               <p className="m-text fq-a">
-                Open any product page in our catalog and click &ldquo;Get Product&rdquo; to message our team on WhatsApp
-                with the exact product link and photo, or call +91-98765-43210.
+                Open any item in the catalogue and tap &ldquo;Get Product&rdquo; to message us on WhatsApp, or call
+                +91-98765-43210.
               </p>
             </details>
             <details>
@@ -798,34 +825,34 @@ const Home: React.FC = () => {
                 <span className="fq-icon" aria-hidden="true"></span>
               </summary>
               <p className="m-text fq-a">
-                We accept cash, major credit and debit cards, UPI payments (PhonePe, Google Pay, Paytm) and bank
-                transfers.
+                We accept cash, credit and debit cards, UPI (PhonePe, Google Pay, Paytm) and bank transfers.
               </p>
             </details>
             <details>
               <summary>
-                <span className="m-text-7 fq-q">Are age recommendations listed on the toys?</span>
+                <span className="m-text-7 fq-q">Do listings include age ranges?</span>
                 <span className="fq-icon" aria-hidden="true"></span>
               </summary>
               <p className="m-text fq-a">
-                Yes. Every product in our catalog displays its recommended age range, key features and safety details.
+                Every toy in the catalogue lists its recommended age band, weight capacity where applicable and key
+                safety details.
               </p>
             </details>
             <details>
               <summary>
-                <span className="m-text-7 fq-q">What types of toys and baby products do you carry?</span>
+                <span className="m-text-7 fq-q">Do you carry baby gear as well as toys?</span>
                 <span className="fq-icon" aria-hidden="true"></span>
               </summary>
               <p className="m-text fq-a">
-                We carry 4×4 electric jeeps and ride-on cars, battery sports bikes and scooters, plus baby cradles,
-                bassinets, strollers, highchairs, walkers and bouncers.
+                Yes — co-sleeper bassinets, travel cots, strollers, highchairs, rockers and walkers alongside jeeps and
+                bikes.
               </p>
             </details>
           </div>
         </div>
       </section>
 
-      {/* contact: Ludhiana store address, phone, email, hours and inquiry form */}
+      {/* contact: shop details beside enquiry form */}
       <section id="contact" data-8b-section="contact" aria-labelledby="contact-title">
         <div className="ct-card m-surface u-wrap">
           <div className="ct-info">
@@ -891,14 +918,14 @@ const Home: React.FC = () => {
                 }
               >
                 <span className="m-badge-4">Open</span>
-                <span className="m-text">Mon – Sun, 9:00 AM – 9:00 PM IST</span>
+                <span className="m-text">Every day, 9:00 AM – 9:00 PM</span>
               </li>
             </ul>
           </div>
 
           <form className="ct-form" onSubmit={handleContactSubmit}>
             <p className="m-text-4 ct-form__lead">
-              Looking for a specific jeep, bike, or baby item? Ask us and we&apos;ll help right away.
+              Looking for something? Ask us and we&apos;ll check the shelf for you.
             </p>
             <label className="m-text-5" htmlFor="ct-name">
               Your name
@@ -938,22 +965,27 @@ const Home: React.FC = () => {
               onChange={(e) => setContactForm((p) => ({ ...p, message: e.target.value }))}
               required
             />
-            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', marginTop: '12px' }}>
-              <button className="m-btn-2" type="submit" style={{ marginTop: 0 }}>
-                <span className="m-btn-2__label">
-                  <span className="m-btn-2__text">Send enquiry</span>
-                </span>
-              </button>
-              <button type="button" className="m-btn-3" onClick={openWhatsAppInquiry}>
-                Send via WhatsApp
-              </button>
-            </div>
+            <button className="m-btn-2" type="submit">
+              <span className="m-btn-2__label">
+                <span className="m-btn-2__text">Send it</span>
+              </span>
+            </button>
             {contactSent && (
               <div className="ct-feedback m-text" role="status">
-                <strong>Thanks, {contactForm.name || 'friend'}!</strong> Your note is ready — for an instant reply
-                from our Ludhiana store, tap &ldquo;Send via WhatsApp&rdquo; or call{' '}
+                <strong>Note saved for {contactForm.name || 'you'}!</strong> For a quick answer, reach us on{' '}
                 <a className="m-link" href="tel:+919876543210">
                   +91-98765-43210
+                </a>{' '}
+                or{' '}
+                <a
+                  className="m-link"
+                  href={`https://wa.me/919876543210?text=${encodeURIComponent(
+                    `Hi Jakc & Jill! Name: ${contactForm.name} (${contactForm.email}). ${contactForm.message}`
+                  )}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  WhatsApp
                 </a>
                 .
               </div>
