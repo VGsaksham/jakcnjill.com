@@ -12,21 +12,21 @@ const ToysCollection: React.FC = () => {
   const [sortBy, setSortBy] = useState('name');
   const [visibleCount, setVisibleCount] = useState(30);
   const PAGE_SIZE = 30;
-  
+
   const categoryFilter = searchParams.get('category') || '';
 
   const filteredAndSortedToys = useMemo(() => {
-    let filtered = toys.filter(toy => {
+    const filtered = toys.filter((toy) => {
       const lower = searchTerm.toLowerCase();
       const matchesName = toy.name.toLowerCase().includes(lower);
       const matchesDescription = toy.description.toLowerCase().includes(lower);
-      const matchesKeywords = Array.isArray(toy.keywords) && toy.keywords.some(k => k.toLowerCase().includes(lower));
+      const matchesKeywords =
+        Array.isArray(toy.keywords) && toy.keywords.some((k) => k.toLowerCase().includes(lower));
       const matchesSearch = matchesName || matchesDescription || matchesKeywords;
       const matchesCategory = !categoryFilter || toy.category === categoryFilter;
       return matchesSearch && matchesCategory;
     });
 
-    // Sort toys
     filtered.sort((a, b) => {
       switch (sortBy) {
         case 'name':
@@ -38,7 +38,7 @@ const ToysCollection: React.FC = () => {
         case 'rating':
           return b.rating - a.rating;
         case 'newest':
-          return b.id - a.id;
+          return a.id - b.id;
         default:
           return 0;
       }
@@ -47,7 +47,6 @@ const ToysCollection: React.FC = () => {
     return filtered;
   }, [searchTerm, categoryFilter, sortBy]);
 
-  // Reset visible count when filters/search/sort change
   React.useEffect(() => {
     setVisibleCount(PAGE_SIZE);
   }, [searchTerm, categoryFilter, sortBy]);
@@ -70,18 +69,20 @@ const ToysCollection: React.FC = () => {
   return (
     <div className="toys-collection">
       <Helmet>
-        <title>Kids Toys Collection - Bikes, Jeeps & Educational Toys | Jack & Jill Toys Ludhiana</title>
-        <meta name="description" content="Browse our extensive collection of premium kids toys in Ludhiana, Punjab. Find bikes, jeeps, educational toys, and more. Quality toys for children of all ages at Jack & Jill Toys." />
-        <meta name="keywords" content="kids toys collection Ludhiana, children bikes Punjab, toy jeeps Ludhiana, educational toys Punjab, baby toys Ludhiana, toy collection India, Jack Jill toys catalog" />
+        <title>Toy Catalogue | Jakc &amp; Jill Toys, Ludhiana</title>
+        <meta
+          name="description"
+          content="Browse our toy catalogue at Jakc & Jill Toys in Ludhiana. Search and filter cars, bikes, baby products and more."
+        />
         <link rel="canonical" href="https://jakcnjill.com/toys" />
-        <meta property="og:title" content="Kids Toys Collection - Jack & Jill Toys Ludhiana" />
-        <meta property="og:description" content="Browse our extensive collection of premium kids toys in Ludhiana, Punjab. Find bikes, jeeps, educational toys, and more." />
-        <meta property="og:url" content="https://jakcnjill.com/toys" />
       </Helmet>
+
       <div className="container">
         <div className="page-header">
-          <h1>Our Toys Collection</h1>
-          <p>Discover the perfect toy for every child's imagination and development.</p>
+          <h1>The toy catalogue</h1>
+          <p>
+            Search by name, filter by shelf category, or tap any photo for a closer look.
+          </p>
         </div>
 
         {/* Search and Filters */}
@@ -93,16 +94,20 @@ const ToysCollection: React.FC = () => {
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
               className="search-input"
+              aria-label="Search toys"
             />
-            <span className="search-icon">🔍</span>
+            <span className="search-icon" aria-hidden="true">
+              🔍
+            </span>
           </div>
 
           <div className="filter-section">
             <h3>Categories</h3>
             <div className="category-filters">
-              {categories.map(category => (
+              {categories.map((category) => (
                 <button
                   key={category.id}
+                  type="button"
                   className={`filter-btn ${categoryFilter === category.id ? 'active' : ''}`}
                   onClick={() => handleCategoryFilter(category.id)}
                 >
@@ -130,7 +135,7 @@ const ToysCollection: React.FC = () => {
           </div>
 
           {(categoryFilter || searchTerm) && (
-            <button onClick={clearFilters} className="clear-filters-btn">
+            <button type="button" onClick={clearFilters} className="clear-filters-btn">
               Clear All Filters
             </button>
           )}
@@ -141,61 +146,67 @@ const ToysCollection: React.FC = () => {
           <p>
             Showing {Math.min(visibleCount, filteredAndSortedToys.length)} of {filteredAndSortedToys.length} items
             {categoryFilter && (
-              <span> in "{categories.find(c => c.id === categoryFilter)?.name}"</span>
+              <span> in &ldquo;{categories.find((c) => c.id === categoryFilter)?.name}&rdquo;</span>
             )}
-            {searchTerm && <span> matching "{searchTerm}"</span>}
+            {searchTerm && <span> matching &ldquo;{searchTerm}&rdquo;</span>}
           </p>
         </div>
 
         {/* Toys Grid */}
         {filteredAndSortedToys.length > 0 ? (
           <div className="products-grid">
-            {filteredAndSortedToys.slice(0, visibleCount).map(toy => (
-              <div key={toy.id} className={`product-card ${!toy.inStock ? 'out-of-stock' : ''}`}>
+            {filteredAndSortedToys.slice(0, visibleCount).map((toy) => (
+              <article key={toy.id} className={`product-card ${!toy.inStock ? 'out-of-stock' : ''}`}>
                 <div className="card-image-container">
                   <Zoom>
-                    <img src={encodeURI(toy.image)} alt={toy.name} className="card-image" loading="lazy" />
+                    <img src={toy.image} alt={toy.name} className="card-image" loading="lazy" />
                   </Zoom>
+                  <div className="card-badge">{toy.age}</div>
                   {!toy.inStock && <div className="out-of-stock-badge">Out of Stock</div>}
-                  <div className="card-badge">20% OFF</div>
                 </div>
-                
+
                 <div className="card-body">
-                  <h3 className="card-title">{toy.name}</h3>
+                  <h2 className="card-title">{toy.name}</h2>
                   {toy.showPrice !== false && (
                     <div className="card-price">
-                      <span className="price-amount">Rs. {toy.price.toLocaleString()}</span>
+                      <span>₹{toy.price.toLocaleString()}</span>
                     </div>
                   )}
-                  <Link 
-                    to={`/toy/${toy.id}`} 
-                    className="btn btn-primary btn-full"
-                  >
-                    View Product
+                  <Link to={`/toy/${toy.id}`} className="m-btn-2">
+                    <span className="m-btn-2__label">
+                      <span className="m-btn-2__text">View toy</span>
+                    </span>
                   </Link>
                 </div>
-              </div>
+              </article>
             ))}
           </div>
         ) : (
           <div className="no-results">
-            <div className="no-results-icon">😔</div>
+            <div className="no-results-icon">🧸</div>
             <h3>No toys found</h3>
             <p>Try adjusting your search terms or filters.</p>
-            <button onClick={clearFilters} className="btn btn-primary">
-              Clear Filters
+            <button type="button" onClick={clearFilters} className="m-btn-2">
+              <span className="m-btn-2__label">
+                <span className="m-btn-2__text">Clear filters</span>
+              </span>
             </button>
           </div>
         )}
 
         {/* Load More */}
         {visibleCount < filteredAndSortedToys.length && (
-          <div style={{ display: 'flex', justifyContent: 'center', marginTop: '2rem' }}>
+          <div style={{ display: 'flex', justifyContent: 'center', marginTop: '2.5rem' }}>
             <button
-              className="btn btn-primary"
-              onClick={() => setVisibleCount(prev => Math.min(prev + PAGE_SIZE, filteredAndSortedToys.length))}
+              type="button"
+              className="m-btn"
+              onClick={() =>
+                setVisibleCount((prev) => Math.min(prev + PAGE_SIZE, filteredAndSortedToys.length))
+              }
             >
-              Load More
+              <span className="m-btn__label">
+                <span className="m-btn__text">Load more toys</span>
+              </span>
             </button>
           </div>
         )}
@@ -204,4 +215,4 @@ const ToysCollection: React.FC = () => {
   );
 };
 
-export default ToysCollection; 
+export default ToysCollection;

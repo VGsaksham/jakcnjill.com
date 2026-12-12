@@ -122,7 +122,7 @@ const ProductDetails: React.FC = () => {
         <meta property="og:title" content={`${toy.name} - Jakc & Jill Toys Ludhiana`} />
         <meta property="og:description" content={`Explore ${toy.name} at Jakc & Jill Toys Ludhiana. ${toy.description}`} />
         <meta property="og:url" content={`https://jakcnjill.com/toy/${toy.id}`} />
-        <meta property="og:image" content={`https://jakcnjill.com${toy.image}`} />
+        <meta property="og:image" content={toy.image} />
         <meta property="product:price:amount" content={toy.price.toString()} />
         <meta property="product:price:currency" content="INR" />
       </Helmet>
@@ -138,11 +138,7 @@ const ProductDetails: React.FC = () => {
               onMouseMove={handleImageHover}
             >
               <Zoom>
-                <img 
-                  src={encodeURI(toy.images[selectedImage] || toy.image)} 
-                  alt={toy.name} 
-                  className="hero-image"
-                />
+                  <img src={toy.images[selectedImage] || toy.image} alt={toy.name} className="hero-image" />
               </Zoom>
               <div className="image-overlay">
                 <div className="overlay-badge">
@@ -159,13 +155,13 @@ const ProductDetails: React.FC = () => {
                     className={`thumbnail ${selectedImage === index ? 'active' : ''}`}
                     onClick={() => setSelectedImage(index)}
                   >
-                    <img src={encodeURI(image)} alt={`${toy.name} view ${index + 1}`} />
+                    <img src={image} alt={`${toy.name} view ${index + 1}`} />
                   </div>
                 ))
               ) : (
                 // Fallback to single image if no variants exist
                 <div className="thumbnail active">
-                  <img src={encodeURI(toy.image)} alt={toy.name} />
+                  <img src={toy.image} alt={toy.name} />
                 </div>
               )}
             </div>

@@ -50,8 +50,8 @@ const About: React.FC = () => {
             </div>
             <div className="story-image">
               <img
-                src="/img/hero-toy.jpg"
-                alt="Kids playing with colourful blocks at Jakc & Jill Toys"
+                src="https://images.unsplash.com/photo-1761396742176-b6a5f17f9620?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8dG95JTIwc3RvcmUlMjB3aW5kb3d8ZW58MXwwfHx8MTc5MTQxNDUwMXww&ixlib=rb-4.1.0&auto=format&fit=crop&w=900&q=60"
+                alt="Jakc & Jill Toys storefront display"
                 style={{ width: '100%', borderRadius: 'var(--radius-1)', objectFit: 'cover' }}
               />
             </div>

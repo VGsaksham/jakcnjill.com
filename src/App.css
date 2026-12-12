@@ -1,20 +1,12 @@
-/* Shared subpage tokens & button adapters aligned with 8B candy palette */
+/* Shared subpage tokens & button helpers aligned with 8B palette */
 :root {
   --primary-color: var(--color-6);
   --secondary-color: var(--color-4);
   --accent-color: var(--color-7);
-  --baby-pink: var(--color-4);
-  --baby-pink-light: var(--color-8);
-  --baby-pink-dark: var(--color-4);
   --background-light: var(--color-1);
   --text-dark: var(--color-2);
   --text-light: #4a433c;
-  --promo-color: var(--color-3);
-  --success-color: var(--color-5);
-  --warning-color: var(--color-7);
   --border-color: var(--color-8);
-  --shadow-color: rgba(36, 32, 28, 0.08);
-  --pink-shadow: rgba(247, 170, 203, 0.28);
 }
 
 .App {
@@ -34,9 +26,6 @@
   padding: 0;
 }
 
-/* Subpage top clearance below floating #navigation */
-.toys-collection,
-.product-details-new,
 .about-page,
 .contact-page {
   padding-top: clamp(92px, 12vh, 120px);
@@ -92,24 +81,16 @@
   width: 100%;
 }
 
-/* Override ToysCollection & subpage card aesthetics to match 8B */
-.toys-collection .page-header,
 .about-hero,
 .contact-hero {
   background: var(--color-3) !important;
   color: var(--color-2) !important;
   border-radius: var(--radius-1) !important;
   padding: clamp(28px, 4vw, 56px) !important;
-  margin-bottom: 2rem !important;
-}
-
-.about-hero,
-.contact-hero {
   width: min(100% - 2 * var(--space-3), 1320px);
   margin: 0 auto 2rem !important;
 }
 
-.toys-collection .page-header h1,
 .about-hero h1,
 .contact-hero h1 {
   color: var(--color-2) !important;
@@ -119,7 +100,6 @@
   letter-spacing: -0.03em;
 }
 
-.toys-collection .page-header p,
 .about-hero p,
 .contact-hero p {
   color: var(--color-2) !important;
@@ -127,103 +107,12 @@
   margin-top: 12px;
 }
 
-.toys-collection .collection-controls {
-  background: var(--color-8) !important;
-  border-radius: var(--radius-1) !important;
-  box-shadow: none !important;
-  padding: clamp(20px, 3vw, 34px) !important;
-}
-
-.toys-collection .search-input,
-.toys-collection .sort-select,
 .contact-page .form-group input,
 .contact-page .form-group select,
 .contact-page .form-group textarea {
   border: 2px solid var(--color-2) !important;
   border-radius: var(--radius-3) !important;
   background: var(--color-1) !important;
-  color: var(--color-2) !important;
-}
-
-.toys-collection .filter-btn {
-  border: 2px solid var(--color-2) !important;
-  border-radius: var(--radius-2) !important;
-  background: var(--color-1) !important;
-  color: var(--color-2) !important;
-  font-weight: 600 !important;
-}
-
-.toys-collection .filter-btn:hover {
-  background: var(--color-3) !important;
-}
-
-.toys-collection .filter-btn.active {
-  background: var(--color-6) !important;
-  border-color: var(--color-6) !important;
-  color: var(--color-1) !important;
-}
-
-.toys-collection .product-card {
-  border: 2px solid var(--color-8) !important;
-  border-radius: var(--radius-1) !important;
-  box-shadow: none !important;
-  background: var(--color-1) !important;
-}
-
-.toys-collection .product-card:hover {
-  border-color: var(--color-4) !important;
-  transform: translateY(-4px);
-}
-
-.toys-collection .card-badge {
-  background: var(--color-7) !important;
-  color: var(--color-2) !important;
-  border-radius: var(--radius-2) !important;
-}
-
-.toys-collection .card-image-container {
-  background: var(--color-1) !important;
-}
-
-.product-details-new {
-  background: var(--color-1) !important;
-}
-
-.product-details-new .hero-section {
-  background: var(--color-8) !important;
-  border-radius: var(--radius-1);
-  width: min(100% - 2 * var(--space-3), 1320px);
-  margin: 0 auto 2rem;
-  padding: clamp(24px, 4vw, 52px) 0 !important;
-}
-
-.product-details-new .hero-section::before {
-  display: none;
-}
-
-.product-details-new .main-image-wrapper {
-  border-radius: var(--radius-1);
-  border: 2px solid var(--color-1);
-  padding: 16px;
-}
-
-.product-details-new .get-product-button.primary {
-  background: var(--color-6) !important;
-  color: var(--color-1) !important;
-  border-radius: var(--radius-2) !important;
-  box-shadow: var(--shadow-2) !important;
-}
-
-.product-details-new .cta-section {
-  background: var(--color-4) !important;
-  color: var(--color-2) !important;
-  border-radius: var(--radius-1);
-  width: min(100% - 2 * var(--space-3), 1320px);
-  margin: 2rem auto 0;
-}
-
-.product-details-new .cta-section h2,
-.product-details-new .cta-section p {
   color: var(--color-2) !important;
 }
 

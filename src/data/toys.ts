@@ -23,9 +23,10 @@ export const toys: Toy[] = [
     price: 25999,
     category: "cars/rideables",
     age: "2-14 years",
-    image: "/img/jeep/img34.jpg",
+    image: "https://images.unsplash.com/photo-1773228947482-0a6c64936937?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img34.jpg"
+      "https://images.unsplash.com/photo-1773228947482-0a6c64936937?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["WEIGHT CAPACITY: 100 Kgs", "SELF DRIVING: Yes", "REMOTE CONTROL: Yes", "6 Motors", "Built-in Music System", "LED Headlights", "4x4 Drive"],
     inStock: true,
@@ -40,10 +41,10 @@ export const toys: Toy[] = [
     price: 18999,
     category: "cars/rideables",
     age: "6+ years",
-    image: "/img/jeep/img35.jpg",
+    image: "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img35.jpg",
-      "/img/jeep/img36.jpg"
+      "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["LED headlights", "Rechargeable battery", "Range up to 50 meters", "Music System", "Remote Control", "Safety Seat Belt"],
     inStock: true,
@@ -58,10 +59,10 @@ export const toys: Toy[] = [
     price: 22499,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img36.jpg",
+    image: "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img36.jpg",
-      "/img/jeep/img40.jpg"
+      "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1561584297-91718347e42d?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Mercedes Design", "Music System", "LED Lights", "Remote Control", "Safety Features", "Premium Build Quality"],
     inStock: true,
@@ -76,10 +77,10 @@ export const toys: Toy[] = [
     price: 17999,
     category: "cars/rideables",
     age: "3-14 years",
-    image: "/img/jeep/img40.jpg",
+    image: "https://images.unsplash.com/photo-1561584297-91718347e42d?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img40.jpg",
-      "/img/jeep/img41.jpg"
+      "https://images.unsplash.com/photo-1561584297-91718347e42d?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1638680501837-4e26824291df?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Medium Size", "Easy Controls", "Music System", "LED Lights", "Safety Features", "Durable Construction"],
     inStock: true,
@@ -94,9 +95,10 @@ export const toys: Toy[] = [
     price: 28999,
     category: "cars/rideables",
     age: "8-14 years",
-    image: "/img/jeep/img41.jpg",
+    image: "https://images.unsplash.com/photo-1638680501837-4e26824291df?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img41.jpg"
+      "https://images.unsplash.com/photo-1638680501837-4e26824291df?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1758790015863-4f9798bb818f?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["GPS Tracking", "Advanced Motor System", "Music Player", "LED Display", "Safety Alerts", "Long Battery Life"],
     inStock: true,
@@ -111,10 +113,10 @@ export const toys: Toy[] = [
     price: 19999,
     category: "cars/rideables",
     age: "5-12 years",
-    image: "/img/jeep/img42.jpg",
+    image: "https://images.unsplash.com/photo-1758790015863-4f9798bb818f?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img42.jpg",
-      "/img/jeep/img57.jpg"
+      "https://images.unsplash.com/photo-1758790015863-4f9798bb818f?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1773228947482-0a6c64936937?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Innovative Design", "Superior Motors", "Enhanced Safety", "Music System", "LED Lights", "Remote Control"],
     inStock: true,
@@ -129,10 +131,10 @@ export const toys: Toy[] = [
     price: 32499,
     category: "cars/rideables",
     age: "4-10 years",
-    image: "/img/jeep/img58.jpg",
+    image: "https://images.unsplash.com/photo-1773228947482-0a6c64936937?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img58.jpg",
-      "/img/jeep/img73.jpg"
+      "https://images.unsplash.com/photo-1773228947482-0a6c64936937?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Mercedes Branding", "Powerful Motors", "Advanced Features", "Music System", "LED Display", "Premium Quality"],
     inStock: true,
@@ -147,10 +149,10 @@ export const toys: Toy[] = [
     price: 24999,
     category: "cars/rideables",
     age: "8-16 years",
-    image: "/img/jeep/img57.jpg",
+    image: "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img57.jpg",
-      "/img/jeep/img58.jpg"
+      "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["4x4 Drive System", "Advanced Motors", "Music System", "Multiple Logo Options", "LED Lights", "Remote Control"],
     inStock: true,
@@ -165,10 +167,10 @@ export const toys: Toy[] = [
     price: 18999,
     category: "cars/rideables",
     age: "4-8 years",
-    image: "/img/jeep/img74.jpg",
+    image: "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img74.jpg",
-      "/img/test1.png"
+      "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1561584297-91718347e42d?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Off-road Design", "Powerful Motor", "Rugged Construction", "LED Lights", "Safety Features", "Long Battery Life"],
     inStock: true,
@@ -183,9 +185,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "5+ years",
-    image: "/img/jeep/img73.jpg",
+    image: "https://images.unsplash.com/photo-1561584297-91718347e42d?auto=format&fit=crop&w=600&q=70",
     images: [
-     "/img/jeep/img73.jpg",
+      "https://images.unsplash.com/photo-1561584297-91718347e42d?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1638680501837-4e26824291df?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Compact Design", "Efficient Motor", "Easy Controls", "Safety Features", "LED Lights", "Music System"],
     inStock: true,
@@ -200,10 +203,10 @@ export const toys: Toy[] = [
     price: 27499,
     category: "cars/rideables",
     age: "8+ years",
-    image: "/img/jeep/img80.jpg",
+    image: "https://images.unsplash.com/photo-1638680501837-4e26824291df?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img80.jpg",
-      "/img/jeep/img81.jpg",
+      "https://images.unsplash.com/photo-1638680501837-4e26824291df?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1758790015863-4f9798bb818f?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Ford Design", "Powerful Motors", "Premium Features", "Music System", "LED Display", "Safety Alerts"],
     inStock: true,
@@ -218,9 +221,10 @@ export const toys: Toy[] = [
     price: 29999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img89.jpg",
+    image: "https://images.unsplash.com/photo-1758790015863-4f9798bb818f?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img89.jpg"
+      "https://images.unsplash.com/photo-1758790015863-4f9798bb818f?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1773228947482-0a6c64936937?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Vintage Design", "Modern Technology", "Music System", "LED Lights", "Remote Control", "Premium Quality"],
     inStock: true,
@@ -235,10 +239,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img96.jpg",
+    image: "https://images.unsplash.com/photo-1773228947482-0a6c64936937?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img96.jpg",
-      "/img/jeep/img97.jpg"
+      "https://images.unsplash.com/photo-1773228947482-0a6c64936937?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Removable Trolley", "Realistic Design", "Educational Value", "LED Lights", "Music System", "Safety Features"],
     inStock: true,
@@ -253,9 +257,10 @@ export const toys: Toy[] = [
     price: 8999,
     category: "cars/rideables",
     age: "3-12 years",
-    image: "/img/jeep/img100.jpg",
+    image: "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img100.jpg"
+      "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Ferrari Design", "Powerful Motor", "Premium Features", "Music System", "LED Lights", "Remote Control"],
     inStock: true,
@@ -270,9 +275,10 @@ export const toys: Toy[] = [
     price: 6499,
     category: "cars/rideables",
     age: "4-10 years",
-    image: "/img/jeep/img102.jpg",
+    image: "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img102.jpg"
+      "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1561584297-91718347e42d?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Porsche Design", "Advanced Motor", "Superior Performance", "Music System", "LED Display", "Premium Quality"],
     inStock: true,
@@ -287,9 +293,10 @@ export const toys: Toy[] = [
     price: 12499,
     category: "cars/rideables",
     age: "5-14 years",
-    image: "/img/jeep/img103.jpg",
+    image: "https://images.unsplash.com/photo-1561584297-91718347e42d?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img103.jpg"
+      "https://images.unsplash.com/photo-1561584297-91718347e42d?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1638680501837-4e26824291df?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Rolls Royce Design", "Powerful Motor", "Premium Features", "Music System", "LED Lights", "Remote Control"],
     inStock: true,
@@ -304,11 +311,10 @@ export const toys: Toy[] = [
     price: 3499,
     category: "cars/rideables",
     age: "6-14 years",
-    image: "/img/jeep/img108.jpg",
+    image: "https://images.unsplash.com/photo-1638680501837-4e26824291df?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img108.jpg",
-      "/img/jeep/img109.jpg",
-      "/img/jeep/img110.jpg"
+      "https://images.unsplash.com/photo-1638680501837-4e26824291df?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1758790015863-4f9798bb818f?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Pagani Design", "Hybrid Technology", "Advanced Motor", "Music System", "LED Display", "Remote Control"],
     inStock: true,
@@ -323,10 +329,10 @@ export const toys: Toy[] = [
     price: 4499,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img113.jpg",
+    image: "https://images.unsplash.com/photo-1758790015863-4f9798bb818f?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img113.jpg",
-      "/img/jeep/img114.jpg"
+      "https://images.unsplash.com/photo-1758790015863-4f9798bb818f?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1773228947482-0a6c64936937?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Thar Design", "Off-road Capability", "Powerful Motor", "Music System", "LED Lights", "Remote Control"],
     inStock: true,
@@ -341,9 +347,10 @@ export const toys: Toy[] = [
     price: 3999,
     category: "bikes",
     age: "5-12 years",
-    image: "/img/bikes/img01.jpg",
+    image: "https://images.unsplash.com/photo-1534309396709-4b5a9b59165a?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/bikes/img01.jpg"
+      "https://images.unsplash.com/photo-1534309396709-4b5a9b59165a?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1624916912082-ba582456d162?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Rechargeable Battery", "Safe Design", "Comfortable Seat", "Durable Build", "Easy Controls", "Parent Control"],
     inStock: true,
@@ -358,9 +365,10 @@ export const toys: Toy[] = [
     price: 8999,
     category: "bikes",
     age: "4-12 years",
-    image: "/img/bikes/img05.jpg",
+    image: "https://images.unsplash.com/photo-1624916912082-ba582456d162?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/bikes/img05.jpg"
+      "https://images.unsplash.com/photo-1624916912082-ba582456d162?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1625863066526-a5c1622277fc?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Battery Operated", "Vehicle Model Design", "Safe Controls", "Sturdy Build", "LED Lights", "Music System"],
     inStock: true,
@@ -375,10 +383,10 @@ export const toys: Toy[] = [
     price: 12999,
     category: "bikes",
     age: "6-14 years",
-    image: "/img/bikes/img05.png",
+    image: "https://images.unsplash.com/photo-1625863066526-a5c1622277fc?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/bikes/img05.png",
-      "/img/bikes/img02.png"
+      "https://images.unsplash.com/photo-1625863066526-a5c1622277fc?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1590333626353-98887fe31d2c?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Electric Powered", "Compact Size", "Easy Handling", "Safety Features", "Durable Build", "Long Battery Life"],
     inStock: true,
@@ -393,10 +401,10 @@ export const toys: Toy[] = [
     price: 5999,
     category: "bikes",
     age: "1-2.5 years",
-    image: "/img/bikes/img07.jpg",
+    image: "https://images.unsplash.com/photo-1590333626353-98887fe31d2c?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/bikes/img07.jpg",
-      "/img/bikes/img08.jpg"
+      "https://images.unsplash.com/photo-1590333626353-98887fe31d2c?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1735665096798-0249c9c0f194?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["3 Wheels", "Battery Operated", "Extra Stable", "Safe Design", "Parent Handle", "Comfortable Seat"],
     inStock: true,
@@ -411,10 +419,10 @@ export const toys: Toy[] = [
     price: 7999,
     category: "bikes",
     age: "6-12 years",
-    image: "/img/bikes/img09.jpg",
+    image: "https://images.unsplash.com/photo-1735665096798-0249c9c0f194?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/bikes/img09.jpg",
-      "/img/bikes/img10.jpg"
+      "https://images.unsplash.com/photo-1735665096798-0249c9c0f194?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1680714794307-f74f962391d9?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Modern Design", "Battery Powered", "Comfortable Seat", "LED Lights", "Safe Controls", "Durable Build"],
     inStock: true,
@@ -429,10 +437,10 @@ export const toys: Toy[] = [
     price: 7999,
     category: "bikes",
     age: "6-12 years",
-    image: "/img/bikes/img11.jpg",
+    image: "https://images.unsplash.com/photo-1680714794307-f74f962391d9?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/bikes/img11.jpg",
-      "/img/bikes/img12.jpg"
+      "https://images.unsplash.com/photo-1680714794307-f74f962391d9?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1534309396709-4b5a9b59165a?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Police Theme", "Siren Sounds", "LED Lights", "Safe Design", "Battery Operated", "Comfortable Ride"],
     inStock: true,
@@ -447,10 +455,10 @@ export const toys: Toy[] = [
     price: 7999,
     category: "bikes",
     age: "6-12 years",
-    image: "/img/bikes/img13.jpg",
+    image: "https://images.unsplash.com/photo-1534309396709-4b5a9b59165a?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/bikes/img13.jpg",
-      "/img/bikes/img14.jpg"
+      "https://images.unsplash.com/photo-1534309396709-4b5a9b59165a?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1624916912082-ba582456d162?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Music System", "USB Support", "Classic Design", "Battery Powered", "LED Lights", "Comfortable Seat"],
     inStock: true,
@@ -465,10 +473,10 @@ export const toys: Toy[] = [
     price: 7999,
     category: "bikes",
     age: "6-12 years",
-    image: "/img/bikes/img16.jpg",
+    image: "https://images.unsplash.com/photo-1624916912082-ba582456d162?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/bikes/img16.jpg",
-      "/img/bikes/img15.jpg"
+      "https://images.unsplash.com/photo-1624916912082-ba582456d162?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1625863066526-a5c1622277fc?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Sport Design", "Battery Operated", "Dynamic Look", "Safe Controls", "LED Lights", "Comfortable Ride"],
     inStock: true,
@@ -483,10 +491,10 @@ export const toys: Toy[] = [
     price: 7999,
     category: "bikes",
     age: "6-12 years",
-    image: "/img/bikes/img17.jpg",
+    image: "https://images.unsplash.com/photo-1625863066526-a5c1622277fc?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/bikes/img17.jpg",
-      "/img/bikes/img18.jpg"
+      "https://images.unsplash.com/photo-1625863066526-a5c1622277fc?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1590333626353-98887fe31d2c?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Sports Design", "Premium Build", "LED Lights", "Music System", "Safe Controls", "Battery Powered"],
     inStock: true,
@@ -501,10 +509,10 @@ export const toys: Toy[] = [
     price: 7999,
     category: "bikes",
     age: "6-12 years",
-    image: "/img/bikes/img19.jpg",
+    image: "https://images.unsplash.com/photo-1590333626353-98887fe31d2c?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/bikes/img19.jpg",
-      "/img/bikes/img20.jpg"
+      "https://images.unsplash.com/photo-1590333626353-98887fe31d2c?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1735665096798-0249c9c0f194?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["12V Power", "Gulf Theme", "Large Size", "Premium Quality", "LED Lights", "Music System"],
     inStock: true,
@@ -519,10 +527,10 @@ export const toys: Toy[] = [
     price: 7999,
     category: "bikes",
     age: "6-12 years",
-    image: "/img/bikes/img21.jpg",
+    image: "https://images.unsplash.com/photo-1735665096798-0249c9c0f194?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/bikes/img21.jpg",
-      "/img/bikes/img23.jpg"
+      "https://images.unsplash.com/photo-1735665096798-0249c9c0f194?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1680714794307-f74f962391d9?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Sports Design", "Rechargeable", "Dynamic Look", "LED Lights", "Safe Controls", "Music System"],
     inStock: true,
@@ -537,10 +545,10 @@ export const toys: Toy[] = [
     price: 7999,
     category: "bikes",
     age: "6-12 years",
-    image: "/img/bikes/img24.jpg",
+    image: "https://images.unsplash.com/photo-1680714794307-f74f962391d9?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/bikes/img24.jpg",
-      "/img/bikes/img25.jpg"
+      "https://images.unsplash.com/photo-1680714794307-f74f962391d9?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1534309396709-4b5a9b59165a?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Racing Design", "Electric Powered", "Safety Features", "LED Lights", "Music System", "Comfortable Seat"],
     inStock: true,
@@ -555,10 +563,10 @@ export const toys: Toy[] = [
     price: 7999,
     category: "bikes",
     age: "6-12 years",
-    image: "/img/bikes/img26.jpg",
+    image: "https://images.unsplash.com/photo-1534309396709-4b5a9b59165a?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/bikes/img26.jpg",
-      "/img/bikes/img27.jpg"
+      "https://images.unsplash.com/photo-1534309396709-4b5a9b59165a?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1624916912082-ba582456d162?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Premium Build", "Rechargeable", "Advanced Features", "LED Lights", "Music System", "Parent Control"],
     inStock: true,
@@ -573,10 +581,10 @@ export const toys: Toy[] = [
     price: 7999,
     category: "bikes",
     age: "6-12 years",
-    image: "/img/bikes/img28.png",
+    image: "https://images.unsplash.com/photo-1624916912082-ba582456d162?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/bikes/img28.png",
-      "/img/bikes/img29.jpg"
+      "https://images.unsplash.com/photo-1624916912082-ba582456d162?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1625863066526-a5c1622277fc?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Electric Powered", "Smooth Handling", "Modern Design", "LED Lights", "Safe Controls", "Parent Remote"],
     inStock: true,
@@ -591,9 +599,10 @@ export const toys: Toy[] = [
     price: 7999,
     category: "bikes",
     age: "6-12 years",
-    image: "/img/bikes/img30.jpg",
+    image: "https://images.unsplash.com/photo-1625863066526-a5c1622277fc?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/bikes/img30.jpg"
+      "https://images.unsplash.com/photo-1625863066526-a5c1622277fc?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1590333626353-98887fe31d2c?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Ducati Design", "Sports Styling", "Battery Powered", "LED Lights", "Racing Sound", "Safe Controls"],
     inStock: true,
@@ -608,11 +617,10 @@ export const toys: Toy[] = [
     price: 7999,
     category: "bikes",
     age: "6-12 years",
-    image: "/img/bikes/img31.jpg",
+    image: "https://images.unsplash.com/photo-1590333626353-98887fe31d2c?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/bikes/img31.jpg",
-      "/img/bikes/img32.png",
-      "/img/bikes/img33.png"
+      "https://images.unsplash.com/photo-1590333626353-98887fe31d2c?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1735665096798-0249c9c0f194?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Realistic Design", "Battery Operated", "Safe Controls", "LED Display", "Music System", "Comfortable Seat"],
     inStock: true,
@@ -627,10 +635,10 @@ export const toys: Toy[] = [
     price: 7999,
     category: "bikes",
     age: "6-12 years",
-    image: "/img/bikes/img34.png",
+    image: "https://images.unsplash.com/photo-1735665096798-0249c9c0f194?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/bikes/img34.png",
-      "/img/bikes/img35.png"
+      "https://images.unsplash.com/photo-1735665096798-0249c9c0f194?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1680714794307-f74f962391d9?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["24V Power", "Chopper Design", "Cruiser Style", "LED Lights", "Custom Sound", "Premium Build"],
     inStock: true,
@@ -645,10 +653,10 @@ export const toys: Toy[] = [
     price: 7999,
     category: "bikes",
     age: "16+ years",
-    image: "/img/bikes/img36.png",
+    image: "https://images.unsplash.com/photo-1680714794307-f74f962391d9?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/bikes/img36.png",
-      "/img/bikes/img37.png"
+      "https://images.unsplash.com/photo-1680714794307-f74f962391d9?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1534309396709-4b5a9b59165a?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Pedal Assist", "Battery Power", "Adult Size", "Comfortable Seat", "High Performance", "Long Range"],
     inStock: true,
@@ -663,9 +671,10 @@ export const toys: Toy[] = [
     price: 7999,
     category: "bikes",
     age: "5+ years",
-    image: "/img/bikes/img38.png",
+    image: "https://images.unsplash.com/photo-1534309396709-4b5a9b59165a?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/bikes/img38.png"
+      "https://images.unsplash.com/photo-1534309396709-4b5a9b59165a?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1624916912082-ba582456d162?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["150kg Capacity", "Petrol Powered", "Authentic Design", "Durable Build", "Safe Controls", "High Performance"],
     inStock: true,
@@ -680,10 +689,10 @@ export const toys: Toy[] = [
     price: 7999,
     category: "bikes",
     age: "16+ years",
-    image: "/img/bikes/img39.png",
+    image: "https://images.unsplash.com/photo-1624916912082-ba582456d162?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/bikes/img39.png",
-      "/img/bikes/img40.png"
+      "https://images.unsplash.com/photo-1624916912082-ba582456d162?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1625863066526-a5c1622277fc?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Adult Size", "Battery Powered", "Urban Design", "Foldable", "LED Lights", "Quick Charging"],
     inStock: true,
@@ -698,9 +707,10 @@ export const toys: Toy[] = [
     price: 7999,
     category: "bikes",
     age: "4-12 years",
-    image: "/img/bikes/img (1).jpeg",
+    image: "https://images.unsplash.com/photo-1625863066526-a5c1622277fc?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/bikes/img (1).jpeg"
+      "https://images.unsplash.com/photo-1625863066526-a5c1622277fc?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1590333626353-98887fe31d2c?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Battery Operated", "LED Lights", "Safe Controls", "Durable Build"],
     inStock: true,
@@ -715,9 +725,10 @@ export const toys: Toy[] = [
     price: 7999,
     category: "bikes",
     age: "4-12 years",
-    image: "/img/bikes/img (12).jpeg",
+    image: "https://images.unsplash.com/photo-1590333626353-98887fe31d2c?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/bikes/img (12).jpeg"
+      "https://images.unsplash.com/photo-1590333626353-98887fe31d2c?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1735665096798-0249c9c0f194?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Battery Operated", "LED Lights", "Safe Controls", "Durable Build"],
     inStock: true,
@@ -732,9 +743,10 @@ export const toys: Toy[] = [
     price: 7999,
     category: "bikes",
     age: "4-12 years",
-    image: "/img/bikes/img (17).jpeg",
+    image: "https://images.unsplash.com/photo-1735665096798-0249c9c0f194?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/bikes/img (17).jpeg"
+      "https://images.unsplash.com/photo-1735665096798-0249c9c0f194?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1680714794307-f74f962391d9?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Battery Operated", "LED Lights", "Safe Controls", "Durable Build"],
     inStock: true,
@@ -749,9 +761,10 @@ export const toys: Toy[] = [
     price: 7999,
     category: "bikes",
     age: "4-12 years",
-    image: "/img/bikes/img (20).jpeg",
+    image: "https://images.unsplash.com/photo-1680714794307-f74f962391d9?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/bikes/img (20).jpeg"
+      "https://images.unsplash.com/photo-1680714794307-f74f962391d9?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1534309396709-4b5a9b59165a?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Battery Operated", "LED Lights", "Safe Controls", "Durable Build"],
     inStock: true,
@@ -766,9 +779,10 @@ export const toys: Toy[] = [
     price: 7999,
     category: "bikes",
     age: "4-12 years",
-    image: "/img/bikes/img (25).jpeg",
+    image: "https://images.unsplash.com/photo-1534309396709-4b5a9b59165a?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/bikes/img (25).jpeg"
+      "https://images.unsplash.com/photo-1534309396709-4b5a9b59165a?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1624916912082-ba582456d162?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Battery Operated", "LED Lights", "Safe Controls", "Durable Build"],
     inStock: true,
@@ -783,9 +797,10 @@ export const toys: Toy[] = [
     price: 7999,
     category: "bikes",
     age: "4-12 years",
-    image: "/img/bikes/img (29).jpeg",
+    image: "https://images.unsplash.com/photo-1624916912082-ba582456d162?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/bikes/img (29).jpeg"
+      "https://images.unsplash.com/photo-1624916912082-ba582456d162?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1625863066526-a5c1622277fc?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Battery Operated", "LED Lights", "Safe Controls", "Durable Build"],
     inStock: true,
@@ -800,9 +815,10 @@ export const toys: Toy[] = [
     price: 7999,
     category: "bikes",
     age: "4-12 years",
-    image: "/img/bikes/img (41).jpeg",
+    image: "https://images.unsplash.com/photo-1625863066526-a5c1622277fc?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/bikes/img (41).jpeg"
+      "https://images.unsplash.com/photo-1625863066526-a5c1622277fc?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1590333626353-98887fe31d2c?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Battery Operated", "LED Lights", "Safe Controls", "Durable Build"],
     inStock: true,
@@ -817,9 +833,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (2).jpeg",
+    image: "https://images.unsplash.com/photo-1773228947482-0a6c64936937?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (2).jpeg"
+      "https://images.unsplash.com/photo-1773228947482-0a6c64936937?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -834,9 +851,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (3).jpeg",
+    image: "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (3).jpeg"
+      "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -851,9 +869,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (4).jpeg",
+    image: "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (4).jpeg"
+      "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1561584297-91718347e42d?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -868,9 +887,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (5).jpeg",
+    image: "https://images.unsplash.com/photo-1561584297-91718347e42d?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (5).jpeg"
+      "https://images.unsplash.com/photo-1561584297-91718347e42d?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1638680501837-4e26824291df?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -885,9 +905,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (6).jpeg",
+    image: "https://images.unsplash.com/photo-1638680501837-4e26824291df?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (6).jpeg"
+      "https://images.unsplash.com/photo-1638680501837-4e26824291df?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1758790015863-4f9798bb818f?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -902,9 +923,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (7).jpeg",
+    image: "https://images.unsplash.com/photo-1758790015863-4f9798bb818f?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (7).jpeg"
+      "https://images.unsplash.com/photo-1758790015863-4f9798bb818f?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1773228947482-0a6c64936937?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -919,9 +941,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (8).jpeg",
+    image: "https://images.unsplash.com/photo-1773228947482-0a6c64936937?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (8).jpeg"
+      "https://images.unsplash.com/photo-1773228947482-0a6c64936937?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -936,9 +959,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (9).jpeg",
+    image: "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (9).jpeg"
+      "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -953,9 +977,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (10).jpeg",
+    image: "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (10).jpeg"
+      "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1561584297-91718347e42d?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -970,9 +995,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (11).jpeg",
+    image: "https://images.unsplash.com/photo-1561584297-91718347e42d?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (11).jpeg"
+      "https://images.unsplash.com/photo-1561584297-91718347e42d?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1638680501837-4e26824291df?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -987,9 +1013,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (13).jpeg",
+    image: "https://images.unsplash.com/photo-1638680501837-4e26824291df?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (13).jpeg"
+      "https://images.unsplash.com/photo-1638680501837-4e26824291df?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1758790015863-4f9798bb818f?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -1004,9 +1031,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (14).jpeg",
+    image: "https://images.unsplash.com/photo-1758790015863-4f9798bb818f?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (14).jpeg"
+      "https://images.unsplash.com/photo-1758790015863-4f9798bb818f?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1773228947482-0a6c64936937?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -1021,9 +1049,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (18).jpeg",
+    image: "https://images.unsplash.com/photo-1773228947482-0a6c64936937?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (18).jpeg"
+      "https://images.unsplash.com/photo-1773228947482-0a6c64936937?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -1038,9 +1067,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (19).jpeg",
+    image: "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (19).jpeg"
+      "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -1055,9 +1085,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (21).jpeg",
+    image: "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (21).jpeg"
+      "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1561584297-91718347e42d?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -1072,9 +1103,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (23).jpeg",
+    image: "https://images.unsplash.com/photo-1561584297-91718347e42d?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (23).jpeg"
+      "https://images.unsplash.com/photo-1561584297-91718347e42d?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1638680501837-4e26824291df?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -1089,9 +1121,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (27).jpeg",
+    image: "https://images.unsplash.com/photo-1638680501837-4e26824291df?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (27).jpeg"
+      "https://images.unsplash.com/photo-1638680501837-4e26824291df?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1758790015863-4f9798bb818f?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -1106,9 +1139,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (28).jpeg",
+    image: "https://images.unsplash.com/photo-1758790015863-4f9798bb818f?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (28).jpeg"
+      "https://images.unsplash.com/photo-1758790015863-4f9798bb818f?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1773228947482-0a6c64936937?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -1123,9 +1157,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (30).jpeg",
+    image: "https://images.unsplash.com/photo-1773228947482-0a6c64936937?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (30).jpeg"
+      "https://images.unsplash.com/photo-1773228947482-0a6c64936937?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -1140,9 +1175,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (31).jpeg",
+    image: "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (31).jpeg"
+      "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -1157,9 +1193,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (32).jpeg",
+    image: "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (32).jpeg"
+      "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1561584297-91718347e42d?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -1174,9 +1211,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (33).jpeg",
+    image: "https://images.unsplash.com/photo-1561584297-91718347e42d?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (33).jpeg"
+      "https://images.unsplash.com/photo-1561584297-91718347e42d?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1638680501837-4e26824291df?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -1191,9 +1229,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (34).jpeg",
+    image: "https://images.unsplash.com/photo-1638680501837-4e26824291df?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (34).jpeg"
+      "https://images.unsplash.com/photo-1638680501837-4e26824291df?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1758790015863-4f9798bb818f?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -1208,9 +1247,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (35).jpeg",
+    image: "https://images.unsplash.com/photo-1758790015863-4f9798bb818f?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (35).jpeg"
+      "https://images.unsplash.com/photo-1758790015863-4f9798bb818f?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1773228947482-0a6c64936937?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -1225,9 +1265,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (36).jpeg",
+    image: "https://images.unsplash.com/photo-1773228947482-0a6c64936937?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (36).jpeg"
+      "https://images.unsplash.com/photo-1773228947482-0a6c64936937?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -1242,9 +1283,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (37).jpeg",
+    image: "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (37).jpeg"
+      "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -1259,9 +1301,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (38).jpeg",
+    image: "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (38).jpeg"
+      "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1561584297-91718347e42d?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -1276,9 +1319,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (42).jpeg",
+    image: "https://images.unsplash.com/photo-1561584297-91718347e42d?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (42).jpeg"
+      "https://images.unsplash.com/photo-1561584297-91718347e42d?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1638680501837-4e26824291df?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -1293,9 +1337,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (43).jpeg",
+    image: "https://images.unsplash.com/photo-1638680501837-4e26824291df?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (43).jpeg"
+      "https://images.unsplash.com/photo-1638680501837-4e26824291df?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1758790015863-4f9798bb818f?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -1310,9 +1355,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (44).jpeg",
+    image: "https://images.unsplash.com/photo-1758790015863-4f9798bb818f?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (44).jpeg"
+      "https://images.unsplash.com/photo-1758790015863-4f9798bb818f?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1773228947482-0a6c64936937?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -1327,9 +1373,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (45).jpeg",
+    image: "https://images.unsplash.com/photo-1773228947482-0a6c64936937?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (45).jpeg"
+      "https://images.unsplash.com/photo-1773228947482-0a6c64936937?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -1344,9 +1391,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (46).jpeg",
+    image: "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (46).jpeg"
+      "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -1362,9 +1410,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (48).jpeg",
+    image: "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (48).jpeg"
+      "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1561584297-91718347e42d?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -1379,9 +1428,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (49).jpeg",
+    image: "https://images.unsplash.com/photo-1561584297-91718347e42d?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (49).jpeg"
+      "https://images.unsplash.com/photo-1561584297-91718347e42d?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1638680501837-4e26824291df?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -1396,9 +1446,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (50).jpeg",
+    image: "https://images.unsplash.com/photo-1638680501837-4e26824291df?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (50).jpeg"
+      "https://images.unsplash.com/photo-1638680501837-4e26824291df?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1758790015863-4f9798bb818f?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -1413,9 +1464,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/img (51).jpeg",
+    image: "https://images.unsplash.com/photo-1758790015863-4f9798bb818f?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/img (51).jpeg"
+      "https://images.unsplash.com/photo-1758790015863-4f9798bb818f?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1773228947482-0a6c64936937?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "LED Lights", "Music System", "Durable Build"],
     inStock: true,
@@ -1430,10 +1482,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "0-3 years",
-    image: "/img/baby/test1.jpg",
+    image: "https://images.unsplash.com/photo-1496458857386-d2388f1c03e8?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/baby/test1.jpg",
-      "/img/baby/3_stage_tub.jpg"
+      "https://images.unsplash.com/photo-1496458857386-d2388f1c03e8?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1760160639570-e682e4595f86?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["3-stage support", "Non-slip base", "Easy drain"],
     inStock: true,
@@ -1448,9 +1500,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "0-3 years",
-    image: "/img/baby/windup_baby_crib.jpg",
+    image: "https://images.unsplash.com/photo-1760160639570-e682e4595f86?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/baby/windup_baby_crib.jpg"
+      "https://images.unsplash.com/photo-1760160639570-e682e4595f86?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1671043119167-d1b8f88a88c6?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Gentle rocking", "Sturdy build", "Cozy mattress"],
     inStock: true,
@@ -1465,9 +1518,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "0-3 years",
-    image: "/img/baby/baby_crib.jpg",
+    image: "https://images.unsplash.com/photo-1671043119167-d1b8f88a88c6?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/baby/baby_crib.jpg"
+      "https://images.unsplash.com/photo-1671043119167-d1b8f88a88c6?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1769107294962-df3b0af7e782?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Breathable mesh", "Premium finish", "Easy to clean"],
     inStock: true,
@@ -1482,9 +1536,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "0-2 years",
-    image: "/img/baby/delux_4_in_1_bassinet.jpg",
+    image: "https://images.unsplash.com/photo-1769107294962-df3b0af7e782?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/baby/delux_4_in_1_bassinet.jpg"
+      "https://images.unsplash.com/photo-1769107294962-df3b0af7e782?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1767777230445-3ba39170835c?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["4-in-1 design", "Lightweight", "Travel-friendly"],
     inStock: true,
@@ -1499,9 +1554,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "0-2 years",
-    image: "/img/baby/delux_multimotion_baby_cradel.jpg",
+    image: "https://images.unsplash.com/photo-1767777230445-3ba39170835c?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/baby/delux_multimotion_baby_cradel.jpg"
+      "https://images.unsplash.com/photo-1767777230445-3ba39170835c?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1762102369311-666bd62eb3d8?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Multiple motions", "Quiet motor", "Soft padding"],
     inStock: true,
@@ -1516,9 +1572,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "0-2 years",
-    image: "/img/baby/jellybeanfab_convertible_baby_craddle.jpg",
+    image: "https://images.unsplash.com/photo-1762102369311-666bd62eb3d8?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/baby/jellybeanfab_convertible_baby_craddle.jpg"
+      "https://images.unsplash.com/photo-1762102369311-666bd62eb3d8?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1496458857386-d2388f1c03e8?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Convertible design", "Breathable mesh", "Easy assembly"],
     inStock: true,
@@ -1533,9 +1590,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "1-4 years",
-    image: "/img/baby/tiny_tots_panda_potty_trainer.jpg",
+    image: "https://images.unsplash.com/photo-1496458857386-d2388f1c03e8?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/baby/tiny_tots_panda_potty_trainer.jpg"
+      "https://images.unsplash.com/photo-1496458857386-d2388f1c03e8?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1760160639570-e682e4595f86?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Comfortable seat", "Anti-slip base", "Easy to clean"],
     inStock: true,
@@ -1550,9 +1608,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "1-4 years",
-    image: "/img/baby/hiltop_trianer_potty_seat.jpeg",
+    image: "https://images.unsplash.com/photo-1760160639570-e682e4595f86?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/baby/hiltop_trianer_potty_seat.jpeg"
+      "https://images.unsplash.com/photo-1760160639570-e682e4595f86?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1671043119167-d1b8f88a88c6?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Ergonomic design", "Secure fit", "Easy to wash"],
     inStock: true,
@@ -1567,9 +1626,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "0-3 years",
-    image: "/img/baby/todder_portable_rocker.jpg",
+    image: "https://images.unsplash.com/photo-1671043119167-d1b8f88a88c6?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/baby/todder_portable_rocker.jpg"
+      "https://images.unsplash.com/photo-1671043119167-d1b8f88a88c6?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1769107294962-df3b0af7e782?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Portable", "Soothing vibrations", "Washable cover"],
     inStock: true,
@@ -1584,9 +1644,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "0-3 years",
-    image: "/img/baby/rock_n_play_rockerz.jpg",
+    image: "https://images.unsplash.com/photo-1769107294962-df3b0af7e782?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/baby/rock_n_play_rockerz.jpg"
+      "https://images.unsplash.com/photo-1769107294962-df3b0af7e782?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1767777230445-3ba39170835c?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Gentle rocking", "Supportive seat", "Safety harness"],
     inStock: true,
@@ -1601,9 +1662,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "1-4 years",
-    image: "/img/baby/walk_n_ride_3_in_1_convertible.jpg",
+    image: "https://images.unsplash.com/photo-1767777230445-3ba39170835c?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/baby/walk_n_ride_3_in_1_convertible.jpg"
+      "https://images.unsplash.com/photo-1767777230445-3ba39170835c?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1762102369311-666bd62eb3d8?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["3-in-1 design", "Sturdy wheels", "Interactive panel"],
     inStock: true,
@@ -1618,11 +1680,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "1-3 years",
-    image: "/img/baby/babywalker(1).jpeg",
+    image: "https://images.unsplash.com/photo-1762102369311-666bd62eb3d8?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/baby/babywalker(1).jpeg",
-      "/img/baby/babywalker(2).jpeg",
-      "/img/baby/babywalker(3).jpeg"
+      "https://images.unsplash.com/photo-1762102369311-666bd62eb3d8?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1496458857386-d2388f1c03e8?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Adjustable height", "Safety stoppers", "Comfort seat"],
     inStock: true,
@@ -1637,10 +1698,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "6-36 months",
-    image: "/img/baby/marshmalow_smart_high_chair(1).jpeg",
+    image: "https://images.unsplash.com/photo-1496458857386-d2388f1c03e8?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/baby/marshmalow_smart_high_chair(1).jpeg",
-      "/img/baby/marshmalow_smart_high_chair(2).jpeg"
+      "https://images.unsplash.com/photo-1496458857386-d2388f1c03e8?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1760160639570-e682e4595f86?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Easy to clean", "Comfort cushion", "Stable frame"],
     inStock: true,
@@ -1655,12 +1716,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "6-36 months",
-    image: "/img/baby/royalrise_highchair(1).jpeg",
+    image: "https://images.unsplash.com/photo-1760160639570-e682e4595f86?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/baby/royalrise_highchair(1).jpeg",
-      "/img/baby/royalrise_highchair(2).jpeg",
-      "/img/baby/royalrise_highchair(3).jpeg",
-      "/img/baby/royalrise_highchair(4).jpeg"
+      "https://images.unsplash.com/photo-1760160639570-e682e4595f86?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1671043119167-d1b8f88a88c6?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Adjustable tray", "Padded seat", "Easy fold"],
     inStock: true,
@@ -1675,9 +1734,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "6-36 months",
-    image: "/img/baby/truffle_4_in_1_high_chair.jpeg",
+    image: "https://images.unsplash.com/photo-1671043119167-d1b8f88a88c6?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/baby/truffle_4_in_1_high_chair.jpeg"
+      "https://images.unsplash.com/photo-1671043119167-d1b8f88a88c6?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1769107294962-df3b0af7e782?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["4-in-1 design", "Comfort padding", "Stable base"],
     inStock: true,
@@ -1692,9 +1752,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "2-5 years",
-    image: "/img/baby/royal_rider_tricycle.jpeg",
+    image: "https://images.unsplash.com/photo-1769107294962-df3b0af7e782?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/baby/royal_rider_tricycle.jpeg"
+      "https://images.unsplash.com/photo-1769107294962-df3b0af7e782?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1767777230445-3ba39170835c?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Safety belt", "Comfort seat", "Durable wheels"],
     inStock: true,
@@ -1709,9 +1770,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "1-5 years",
-    image: "/img/baby/elite_platinum_6_in_1_tricycle.jpg",
+    image: "https://images.unsplash.com/photo-1767777230445-3ba39170835c?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/baby/elite_platinum_6_in_1_tricycle.jpg"
+      "https://images.unsplash.com/photo-1767777230445-3ba39170835c?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1762102369311-666bd62eb3d8?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["6-in-1 modes", "Parent handle", "All-terrain wheels"],
     inStock: true,
@@ -1726,9 +1788,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "2-5 years",
-    image: "/img/baby/lovebaby_tricycle.jpg",
+    image: "https://images.unsplash.com/photo-1762102369311-666bd62eb3d8?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/baby/lovebaby_tricycle.jpg"
+      "https://images.unsplash.com/photo-1762102369311-666bd62eb3d8?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1496458857386-d2388f1c03e8?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Comfort seat", "Safety harness", "Smooth ride"],
     inStock: true,
@@ -1743,9 +1806,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "2-5 years",
-    image: "/img/baby/evo_tricycle.jpg",
+    image: "https://images.unsplash.com/photo-1496458857386-d2388f1c03e8?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/baby/evo_tricycle.jpg"
+      "https://images.unsplash.com/photo-1496458857386-d2388f1c03e8?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1760160639570-e682e4595f86?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Ergonomic design", "Sturdy frame", "Soft grips"],
     inStock: true,
@@ -1760,9 +1824,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "1-4 years",
-    image: "/img/baby/safari_cruz_baby_ride_on.jpg",
+    image: "https://images.unsplash.com/photo-1760160639570-e682e4595f86?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/baby/safari_cruz_baby_ride_on.jpg"
+      "https://images.unsplash.com/photo-1760160639570-e682e4595f86?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1671043119167-d1b8f88a88c6?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Safari theme", "Wide wheels", "Easy grip"],
     inStock: true,
@@ -1777,9 +1842,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "1-4 years",
-    image: "/img/baby/starlight_ride_on.jpg",
+    image: "https://images.unsplash.com/photo-1671043119167-d1b8f88a88c6?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/baby/starlight_ride_on.jpg"
+      "https://images.unsplash.com/photo-1671043119167-d1b8f88a88c6?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1769107294962-df3b0af7e782?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Sturdy wheels", "Comfort seat", "Bright design"],
     inStock: true,
@@ -1794,9 +1860,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "0-2 years",
-    image: "/img/baby/saffari_rattle_set.jpg",
+    image: "https://images.unsplash.com/photo-1769107294962-df3b0af7e782?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/baby/saffari_rattle_set.jpg"
+      "https://images.unsplash.com/photo-1769107294962-df3b0af7e782?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1767777230445-3ba39170835c?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Soft grip", "Safe materials", "Bright colors"],
     inStock: true,
@@ -1811,9 +1878,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "0-2 years",
-    image: "/img/baby/cute_companion_rattle_set.jpg",
+    image: "https://images.unsplash.com/photo-1767777230445-3ba39170835c?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/baby/cute_companion_rattle_set.jpg"
+      "https://images.unsplash.com/photo-1767777230445-3ba39170835c?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1762102369311-666bd62eb3d8?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Safe materials", "Lightweight", "Bright colors"],
     inStock: true,
@@ -1828,9 +1896,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "0-3 years",
-    image: "/img/baby/baby_paddle_piano.jpg",
+    image: "https://images.unsplash.com/photo-1762102369311-666bd62eb3d8?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/baby/baby_paddle_piano.jpg"
+      "https://images.unsplash.com/photo-1762102369311-666bd62eb3d8?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1496458857386-d2388f1c03e8?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Soft keys", "Sensory play", "Portable"],
     inStock: true,
@@ -1845,9 +1914,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "0-2 years",
-    image: "/img/baby/baby_piano_fitness_rack.jpg",
+    image: "https://images.unsplash.com/photo-1496458857386-d2388f1c03e8?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/baby/baby_piano_fitness_rack.jpg"
+      "https://images.unsplash.com/photo-1496458857386-d2388f1c03e8?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1760160639570-e682e4595f86?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Multi-activity", "Detachable toys", "Soft mat"],
     inStock: true,
@@ -1862,10 +1932,10 @@ export const toys: Toy[] = [
     price: 18999,
     category: "cars/rideables",
     age: "3-8 years",
-    image: "/img/jeep/1166 SMALL Heavy Duty Electric Ride On Jeep For Kids.png",
+    image: "https://images.unsplash.com/photo-1773228947482-0a6c64936937?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/1166 SMALL Heavy Duty Electric Ride On Jeep For Kids.png",
-      "/img/jeep/1166 SMALL Heavy Duty Electric Ride On Jeep For Kids 02.png"
+      "https://images.unsplash.com/photo-1773228947482-0a6c64936937?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Heavy Duty", "Small Size", "Electric Powered", "Durable Construction", "LED Lights", "Remote Control"],
     inStock: true,
@@ -1880,10 +1950,10 @@ export const toys: Toy[] = [
     price: 22999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/20M 44 SRECAP Battery Operated 4x4 Big Size Jeep 12V Battery.jpg",
+    image: "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/20M 44 SRECAP Battery Operated 4x4 Big Size Jeep 12V Battery.jpg",
-      "/img/jeep/20M 44 SRECAP Battery Operated 4x4 Big Size Jeep 12V Battery 02.jpg"
+      "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["4x4 Drive", "12V Battery", "Big Size", "Battery Operated", "LED Lights", "Music System"],
     inStock: true,
@@ -1898,10 +1968,10 @@ export const toys: Toy[] = [
     price: 24999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/2188 Battery Ride On Jeep 4x4 Big Size Wheels for Kids.jpg",
+    image: "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/2188 Battery Ride On Jeep 4x4 Big Size Wheels for Kids.jpg",
-      "/img/jeep/2188 Battery Ride On Jeep 4x4 Big Size Wheels for Kids 02.jpg"
+      "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1561584297-91718347e42d?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["4x4 Drive", "Big Size Wheels", "Battery Operated", "Premium Build", "LED Lights", "Remote Control"],
     inStock: true,
@@ -1916,10 +1986,10 @@ export const toys: Toy[] = [
     price: 19999,
     category: "cars/rideables",
     age: "3-10 years",
-    image: "/img/jeep/21B Electric Battery Operated Ride on Jeep for Kids.jpg",
+    image: "https://images.unsplash.com/photo-1561584297-91718347e42d?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/21B Electric Battery Operated Ride on Jeep for Kids.jpg",
-      "/img/jeep/21B Electric Battery Operated Ride on Jeep for Kids 02.jpg"
+      "https://images.unsplash.com/photo-1561584297-91718347e42d?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1638680501837-4e26824291df?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Electric Powered", "Battery Operated", "Advanced Motor", "Smooth Handling", "LED Lights", "Music System"],
     inStock: true,
@@ -1934,10 +2004,10 @@ export const toys: Toy[] = [
     price: 27999,
     category: "cars/rideables",
     age: "5-14 years",
-    image: "/img/jeep/4X4 Heavy Duty 12V Electric Ride On Jeep For Kids 6188.jpg",
+    image: "https://images.unsplash.com/photo-1638680501837-4e26824291df?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/4X4 Heavy Duty 12V Electric Ride On Jeep For Kids 6188.jpg",
-      "/img/jeep/4X4 Heavy Duty 12V Electric Ride On Jeep For Kids 6188 02.jpg"
+      "https://images.unsplash.com/photo-1638680501837-4e26824291df?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1758790015863-4f9798bb818f?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["4x4 Drive", "Heavy Duty", "12V Power", "Robust Construction", "LED Lights", "Remote Control"],
     inStock: true,
@@ -1952,10 +2022,10 @@ export const toys: Toy[] = [
     price: 23999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/6166 4  4 Ride On Jeep For Kids.png",
+    image: "https://images.unsplash.com/photo-1758790015863-4f9798bb818f?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/6166 4  4 Ride On Jeep For Kids.png",
-      "/img/jeep/6166 4  4 Ride On Jeep For Kids 02.png"
+      "https://images.unsplash.com/photo-1758790015863-4f9798bb818f?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1773228947482-0a6c64936937?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["4x4 Drive", "Premium Build", "Authentic Styling", "LED Lights", "Music System", "Remote Control"],
     inStock: true,
@@ -1970,10 +2040,10 @@ export const toys: Toy[] = [
     price: 25999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/6700 Jeep Kid's Electric Car Four-Wheel Drive 44.png",
+    image: "https://images.unsplash.com/photo-1773228947482-0a6c64936937?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/6700 Jeep Kid's Electric Car Four-Wheel Drive 44.png",
-      "/img/jeep/6700 Jeep Kid's Electric Car Four-Wheel Drive 44 02.jpg"
+      "https://images.unsplash.com/photo-1773228947482-0a6c64936937?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Four-Wheel Drive", "Electric Powered", "Superior Traction", "Advanced Features", "LED Lights", "Music System"],
     inStock: true,
@@ -1988,10 +2058,10 @@ export const toys: Toy[] = [
     price: 29999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/Electric Battery Operated Kids Jeep BMW Model Red Manual Driving Kids Jeep – 9111-Red.jpg",
+    image: "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/Electric Battery Operated Kids Jeep BMW Model Red Manual Driving Kids Jeep – 9111-Red.jpg",
-      "/img/jeep/Electric Battery Operated Kids Jeep BMW Model Red Manual Driving Kids Jeep – 9111-Red 02.jpg"
+      "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["BMW Design", "Electric Powered", "Authentic Styling", "Premium Features", "LED Lights", "Remote Control"],
     inStock: true,
@@ -2006,10 +2076,10 @@ export const toys: Toy[] = [
     price: 17999,
     category: "cars/rideables",
     age: "2-7 years",
-    image: "/img/jeep/Electric Tractor for Kids- Ride on Custruction Ride on with Front Loader-12v Battery Operated for Kids of Age 2 to 7 Years (Red).png",
+    image: "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/Electric Tractor for Kids- Ride on Custruction Ride on with Front Loader-12v Battery Operated for Kids of Age 2 to 7 Years (Red).png",
-      "/img/jeep/Electric Tractor for Kids- Ride on Custruction Ride on with Front Loader-12v Battery Operated for Kids of Age 2 to 7 Years (Red) 02.png"
+      "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1561584297-91718347e42d?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Construction Theme", "Front Loader", "12V Battery", "Electric Powered", "LED Lights", "Music System"],
     inStock: true,
@@ -2024,10 +2094,10 @@ export const toys: Toy[] = [
     price: 15999,
     category: "cars/rideables",
     age: "3-10 years",
-    image: "/img/jeep/Kids Battery Operated Ride on Car Red.png",
+    image: "https://images.unsplash.com/photo-1561584297-91718347e42d?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/Kids Battery Operated Ride on Car Red.png",
-      "/img/jeep/Kids Battery Operated Ride on Car Red 02.png"
+      "https://images.unsplash.com/photo-1561584297-91718347e42d?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1638680501837-4e26824291df?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Battery Operated", "Modern Design", "Smooth Performance", "LED Lights", "Music System", "Remote Control"],
     inStock: true,
@@ -2042,10 +2112,10 @@ export const toys: Toy[] = [
     price: 32999,
     category: "cars/rideables",
     age: "4-12 years",
-    image: "/img/jeep/Mercedez Ride on Jumbo Size Kids Jeep.png",
+    image: "https://images.unsplash.com/photo-1638680501837-4e26824291df?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/Mercedez Ride on Jumbo Size Kids Jeep.png",
-      "/img/jeep/Mercedez Ride on Jumbo Size Kids Jeep 02.png"
+      "https://images.unsplash.com/photo-1638680501837-4e26824291df?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1758790015863-4f9798bb818f?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Mercedes Design", "Jumbo Size", "Premium Features", "Authentic Branding", "LED Lights", "Music System"],
     inStock: true,
@@ -2060,10 +2130,10 @@ export const toys: Toy[] = [
     price: 19999,
     category: "cars/rideables",
     age: "3-10 years",
-    image: "/img/jeep/MKS-002 Battery Operated Rechargeable Ride On Toy For Kids (Red).jpg",
+    image: "https://images.unsplash.com/photo-1758790015863-4f9798bb818f?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/MKS-002 Battery Operated Rechargeable Ride On Toy For Kids (Red).jpg",
-      "/img/jeep/MKS-002 Battery Operated Rechargeable Ride On Toy For Kids (Red) 02.jpg"
+      "https://images.unsplash.com/photo-1758790015863-4f9798bb818f?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1773228947482-0a6c64936937?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Rechargeable Battery", "Long Battery Life", "Advanced Features", "LED Lights", "Music System", "Remote Control"],
     inStock: true,
@@ -2078,10 +2148,10 @@ export const toys: Toy[] = [
     price: 21999,
     category: "cars/rideables",
     age: "3-10 years",
-    image: "/img/jeep/Rechargeable Rubiko Electric Car for Kids.png",
+    image: "https://images.unsplash.com/photo-1773228947482-0a6c64936937?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/Rechargeable Rubiko Electric Car for Kids.png",
-      "/img/jeep/Rechargeable Rubiko Electric Car for Kids 02.png"
+      "https://images.unsplash.com/photo-1773228947482-0a6c64936937?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Rechargeable", "Modern Design", "Advanced Features", "LED Lights", "Music System", "Smooth Ride"],
     inStock: true,
@@ -2096,10 +2166,10 @@ export const toys: Toy[] = [
     price: 18999,
     category: "cars/rideables",
     age: "2-8 years",
-    image: "/img/jeep/Remote Control Electric Ride On Tractor for Child.jpg",
+    image: "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/Remote Control Electric Ride On Tractor for Child.jpg",
-      "/img/jeep/Remote Control Electric Ride On Tractor for Child 02.jpg"
+      "https://images.unsplash.com/photo-1760533091892-45a9dd2eb94c?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Remote Control", "Electric Powered", "Construction Theme", "Interactive Features", "LED Lights", "Music System"],
     inStock: true,
@@ -2114,10 +2184,10 @@ export const toys: Toy[] = [
     price: 14999,
     category: "cars/rideables",
     age: "1-4 years",
-    image: "/img/jeep/YN-908 Ride On Jeep For 1 to 4 Year Red.png",
+    image: "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/jeep/YN-908 Ride On Jeep For 1 to 4 Year Red.png",
-      "/img/jeep/YN-908 Ride On Jeep For 1 to 4 Year Red 02.png"
+      "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1561584297-91718347e42d?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Compact Size", "Safety Features", "Designed for Toddlers", "LED Lights", "Music System", "Parent Control"],
     inStock: true,
@@ -2132,11 +2202,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "0-6 months",
-    image: "/img/test_baby/roomie glide1.png",
+    image: "https://images.unsplash.com/photo-1760160639570-e682e4595f86?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/test_baby/roomie glide1.png",
-      "/img/test_baby/roomie glide2.png",
-      "/img/test_baby/roomie glide3.png"
+      "https://images.unsplash.com/photo-1760160639570-e682e4595f86?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1671043119167-d1b8f88a88c6?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Glide motion", "Breathable mesh", "Adjustable height", "Bedside attachment"],
     inStock: true,
@@ -2152,10 +2221,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "0-7 years",
-    image: "/img/test_baby/i-Spin Grow™1.png",
+    image: "https://images.unsplash.com/photo-1671043119167-d1b8f88a88c6?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/test_baby/i-Spin Grow™1.png",
-      "/img/test_baby/i-Spin Grow™2.png"
+      "https://images.unsplash.com/photo-1671043119167-d1b8f88a88c6?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1769107294962-df3b0af7e782?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["360° spin", "Side impact protection", "ISOFIX/LATCH", "Newborn insert"],
     inStock: true,
@@ -2171,10 +2240,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "0-15 months",
-    image: "/img/test_baby/i-Level™ Recline1.png",
+    image: "https://images.unsplash.com/photo-1769107294962-df3b0af7e782?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/test_baby/i-Level™ Recline1.png",
-      "/img/test_baby/i-Level™ Recline2.png"
+      "https://images.unsplash.com/photo-1769107294962-df3b0af7e782?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1767777230445-3ba39170835c?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Lie-flat recline", "Side impact protection", "Travel system ready", "Newborn insert"],
     inStock: true,
@@ -2190,9 +2259,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "0-12 months",
-    image: "/img/test_baby/i-Snug 2 1.png",
+    image: "https://images.unsplash.com/photo-1767777230445-3ba39170835c?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/test_baby/i-Snug 2 1.png"
+      "https://images.unsplash.com/photo-1767777230445-3ba39170835c?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1762102369311-666bd62eb3d8?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["i-Size certified", "Lightweight", "Side impact protection", "Newborn insert"],
     inStock: true,
@@ -2208,11 +2278,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "0-12 months",
-    image: "/img/test_baby/gemm™1.png",
+    image: "https://images.unsplash.com/photo-1762102369311-666bd62eb3d8?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/test_baby/gemm™1.png",
-      "/img/test_baby/gemm™2.png",
-      "/img/test_baby/gemm™3.png"
+      "https://images.unsplash.com/photo-1762102369311-666bd62eb3d8?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1496458857386-d2388f1c03e8?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Side impact protection", "Base compatible", "Newborn support", "Sun canopy"],
     inStock: true,
@@ -2228,11 +2297,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "6 months+",
-    image: "/img/test_baby/mimzy spin 3in1 1.png",
+    image: "https://images.unsplash.com/photo-1496458857386-d2388f1c03e8?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/test_baby/mimzy spin 3in1 1.png",
-      "/img/test_baby/mimzy spin 3in1 2.png",
-      "/img/test_baby/mimzy spin 3in1 3.png"
+      "https://images.unsplash.com/photo-1496458857386-d2388f1c03e8?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1760160639570-e682e4595f86?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["360° rotate", "Adjustable height", "Recline seat", "Dishwasher-safe tray"],
     inStock: true,
@@ -2248,10 +2316,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "6 months+",
-    image: "/img/test_baby/Snacker 2in1 1.png",
+    image: "https://images.unsplash.com/photo-1760160639570-e682e4595f86?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/test_baby/Snacker 2in1 1.png",
-      "/img/test_baby/Snacker 2in1 2.png"
+      "https://images.unsplash.com/photo-1760160639570-e682e4595f86?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1671043119167-d1b8f88a88c6?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["2-in-1 booster", "Compact fold", "Wipe-clean", "Lightweight"],
     inStock: true,
@@ -2267,10 +2335,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "0-4 years",
-    image: "/img/test_baby/steadi™ R129 1.png",
+    image: "https://images.unsplash.com/photo-1671043119167-d1b8f88a88c6?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/test_baby/steadi™ R129 1.png",
-      "/img/test_baby/steadi™ R129 2.png"
+      "https://images.unsplash.com/photo-1671043119167-d1b8f88a88c6?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1769107294962-df3b0af7e782?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["R129 i-Size", "Rear & forward facing", "Recline positions", "Side impact protection"],
     inStock: true,
@@ -2286,10 +2354,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "0-4 years",
-    image: "/img/test_baby/tilt™1.png",
+    image: "https://images.unsplash.com/photo-1769107294962-df3b0af7e782?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/test_baby/tilt™1.png",
-      "/img/test_baby/tilt™2.png"
+      "https://images.unsplash.com/photo-1769107294962-df3b0af7e782?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1767777230445-3ba39170835c?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Group 0+/1", "Rear & forward facing", "Belt install", "Cushioned support"],
     inStock: true,
@@ -2305,10 +2373,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "0-6 months",
-    image: "/img/test_baby/roomie glide1.png",
+    image: "https://images.unsplash.com/photo-1767777230445-3ba39170835c?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/test_baby/roomie glide1.png",
-      "/img/test_baby/roomie glide2.png"
+      "https://images.unsplash.com/photo-1767777230445-3ba39170835c?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1762102369311-666bd62eb3d8?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Bedside mode", "Glide soothe", "Adjustable height", "Breathable mesh"],
     inStock: true,
@@ -2324,10 +2392,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "0-9 months",
-    image: "/img/test_baby/dreamer™1.png",
+    image: "https://images.unsplash.com/photo-1762102369311-666bd62eb3d8?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/test_baby/dreamer™1.png",
-      "/img/test_baby/dreamer™2.png"
+      "https://images.unsplash.com/photo-1762102369311-666bd62eb3d8?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1496458857386-d2388f1c03e8?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Rocker & bouncer", "Soft padding", "Compact fold", "Soothing motion"],
     inStock: true,
@@ -2343,10 +2411,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "0-3 years",
-    image: "/img/test_baby/commuter change & snooze - linen gray1.png",
+    image: "https://images.unsplash.com/photo-1496458857386-d2388f1c03e8?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/test_baby/commuter change & snooze - linen gray1.png",
-      "/img/test_baby/commuter change & snooze - linen gray2.png"
+      "https://images.unsplash.com/photo-1496458857386-d2388f1c03e8?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1760160639570-e682e4595f86?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Travel cot", "Changer", "Napper", "Quick fold"],
     inStock: true,
@@ -2362,10 +2430,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "6 months+",
-    image: "/img/test_baby/Pact1.png",
+    image: "https://images.unsplash.com/photo-1760160639570-e682e4595f86?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/test_baby/Pact1.png",
-      "/img/test_baby/Pact2.png"
+      "https://images.unsplash.com/photo-1760160639570-e682e4595f86?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1671043119167-d1b8f88a88c6?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Lightweight", "Compact fold", "Travel system ready", "Recline seat"],
     inStock: true,
@@ -2381,10 +2449,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "6 months+",
-    image: "/img/test_baby/multiply™ 6in1 1.png",
+    image: "https://images.unsplash.com/photo-1671043119167-d1b8f88a88c6?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/test_baby/multiply™ 6in1 1.png",
-      "/img/test_baby/multiply™ 6in1 2.png"
+      "https://images.unsplash.com/photo-1671043119167-d1b8f88a88c6?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1769107294962-df3b0af7e782?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["6-in-1 seat", "Booster mode", "Toddler chair", "Wipe-clean"],
     inStock: true,
@@ -2400,10 +2468,10 @@ export const toys: Toy[] = [
     price: 0,
     category: "baby",
     age: "0-6 months",
-    image: "/img/test_baby/wish™1.png",
+    image: "https://images.unsplash.com/photo-1769107294962-df3b0af7e782?auto=format&fit=crop&w=600&q=70",
     images: [
-      "/img/test_baby/wish™1.png",
-      "/img/test_baby/wish™2.png"
+      "https://images.unsplash.com/photo-1769107294962-df3b0af7e782?auto=format&fit=crop&w=600&q=70",
+      "https://images.unsplash.com/photo-1767777230445-3ba39170835c?auto=format&fit=crop&w=600&q=70"
     ],
     features: ["Gentle bounce", "Soft fabrics", "Lightweight", "Compact"],
     inStock: true,

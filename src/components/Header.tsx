@@ -117,7 +117,7 @@ const Header: React.FC = () => {
             strokeLinecap="round"
           />
         </svg>
-        <span>Jakc &amp; Jill</span>
+        <span>jakc &amp; jill</span>
       </Link>
 
       <button
@@ -157,6 +157,21 @@ const Header: React.FC = () => {
             </a>
           </li>
           <li>
+            <a className="m-link-2" href="/#squad" onClick={(e) => handleSectionLink(e, 'squad')}>
+              Test Squad
+            </a>
+          </li>
+          <li>
+            <a className="m-link-2" href="/#hospital" onClick={(e) => handleSectionLink(e, 'hospital')}>
+              Toy hospital
+            </a>
+          </li>
+          <li>
+            <a className="m-link-2" href="/#tinker" onClick={(e) => handleSectionLink(e, 'tinker')}>
+              Tinker table
+            </a>
+          </li>
+          <li>
             <Link
               className="m-link-2"
               to="/toys"
@@ -169,16 +184,6 @@ const Header: React.FC = () => {
             >
               Catalogue
             </Link>
-          </li>
-          <li>
-            <a className="m-link-2" href="/#squad" onClick={(e) => handleSectionLink(e, 'squad')}>
-              Favourites
-            </a>
-          </li>
-          <li>
-            <a className="m-link-2" href="/#hospital" onClick={(e) => handleSectionLink(e, 'hospital')}>
-              Care counter
-            </a>
           </li>
           <li>
             <a className="m-link-2" href="/#contact" onClick={(e) => handleSectionLink(e, 'contact')}>
