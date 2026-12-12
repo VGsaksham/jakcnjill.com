@@ -127,6 +127,8 @@ export function initMotion8b(options: { enableWheel?: boolean } = {}): () => voi
 
   const resizeObserver = new ResizeObserver(remeasure);
   resizeObserver.observe(document.body);
+  document.querySelectorAll('[data-8b-box]').forEach((el) => resizeObserver.observe(el));
+  requestAnimationFrame(remeasure);
   cleanups.push(() => resizeObserver.disconnect());
 
   document.fonts.ready.then(remeasure);

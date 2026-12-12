@@ -648,7 +648,9 @@ html { --ease-expo-out: linear(0, 0.086 1.3%, 0.1291 2%, 0.1702 2.7%, 0.2463 4.1
     --squad-len: calc((var(--n) - 1) * .24 + 1);
     translate: calc((1 - var(--squad-p)) * (var(--squad-deck-cw) / 2 - (var(--squad-card-x) - var(--squad-deck-x) + var(--squad-card-w) / 2) + var(--squad-k) * 14px)) calc((1 - var(--squad-p)) * ((var(--squad-deck-ch) / 2 - (var(--squad-card-y) - var(--squad-deck-y) + var(--squad-card-h) / 2)) * .7 + max(var(--squad-k), -1 * var(--squad-k)) * 10px));
     rotate: calc((1 - var(--squad-p)) * var(--squad-k) * 7deg);
-    animation: squad-deal linear(0, 0.0001, 0.0005, 0.0017, 0.004, 0.0078, 0.0135, 0.0214, 0.032, 0.0456, 0.0625, 0.0832, 0.108, 0.1373, 0.1715, 0.2109, 0.256, 0.3071, 0.3645, 0.4287, 0.5, 0.5713, 0.6355, 0.6929, 0.744, 0.7891, 0.8285, 0.8627, 0.892, 0.9168, 0.9375, 0.9544, 0.968, 0.9786, 0.9865, 0.9922, 0.996, 0.9983, 0.9995, 0.9999, 1) both;
+    animation-name: squad-deal;
+    animation-timing-function: linear(0, 0.0001, 0.0005, 0.0017, 0.004, 0.0078, 0.0135, 0.0214, 0.032, 0.0456, 0.0625, 0.0832, 0.108, 0.1373, 0.1715, 0.2109, 0.256, 0.3071, 0.3645, 0.4287, 0.5, 0.5713, 0.6355, 0.6929, 0.744, 0.7891, 0.8285, 0.8627, 0.892, 0.9168, 0.9375, 0.9544, 0.968, 0.9786, 0.9865, 0.9922, 0.996, 0.9983, 0.9995, 0.9999, 1);
+    animation-fill-mode: both;
     animation-timeline: --squad-deck;
     animation-range: cover calc(12vh + var(--i) * .24 / var(--squad-len) * (50% - 14vh)) cover calc(12vh + (var(--i) * .24 + 1) / var(--squad-len) * (50% - 14vh));
   }
@@ -806,7 +808,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
   #shelves::after { content: ""; display: block; height: var(--shelves-d); }
   #shelves .sh-view { position: sticky; top: 0; display: flex; flex-direction: column; justify-content: center; min-height: 100svh; padding-block: clamp(72px, 10vh, 110px) clamp(28px, 5vh, 56px); overflow: hidden; }
   #shelves .sh-head { margin-bottom: clamp(24px, 4vh, 48px); }
-  #shelves .sh-list { display: flex; width: max-content; max-width: none; margin: 0; gap: clamp(40px, 5vw, 88px); translate: calc(var(--shelves-p) * -1 * var(--shelves-d)) 0; animation: shelves-track linear both; animation-timeline: --shelves; animation-range: contain var(--space-2) contain calc(var(--space-2) + max(1px, var(--shelves-d))); }
+  #shelves .sh-list { display: flex; width: max-content; max-width: none; margin: 0; gap: clamp(40px, 5vw, 88px); translate: calc(var(--shelves-p) * -1 * var(--shelves-d)) 0; animation-name: shelves-track; animation-timing-function: linear; animation-fill-mode: both; animation-timeline: --shelves; animation-range: contain var(--space-2) contain calc(var(--space-2) + max(1px, var(--shelves-d))); }
   #shelves .sh-item { width: clamp(270px, 25vw, 360px); }
   #shelves .sh-photo { width: min(70%, 30vh); }
   @media (max-width: 899px) {
@@ -824,10 +826,10 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
   #tinker .tk-run { view-timeline: --tinker-run block; }
-  #tinker .tk-ball { offset-path: shape(from 50% 0%, curve to calc(37% - 8px) calc(18% + 26.8px) with 50% calc(9.9% + 14.74px) / calc(37% - 8px) calc(8.1% + 12.06px), curve to calc(63% + 8px) calc(38% + 10.8px) with calc(37% - 8px) calc(29% + 18px) / calc(63% + 8px) calc(27% + 19.6px), curve to calc(37% - 8px) calc(58% - 5.2px) with calc(63% + 8px) calc(49% + 2px) / calc(37% - 8px) calc(47% + 3.6px), curve to calc(63% + 8px) calc(78% - 21.2px) with calc(37% - 8px) calc(69% - 14px) / calc(63% + 8px) calc(67% - 12.4px), curve to 50% 100% with calc(63% + 8px) calc(90.1% - 9.54px) / 50% calc(87.9% - 11.66px)); offset-anchor: 50% 50%; offset-rotate: 0deg; animation: tinker-roll linear both; animation-timeline: --tinker-run; animation-range: cover 38vh cover calc(100% - 72vh); }
+  #tinker .tk-ball { offset-path: shape(from 50% 0%, curve to calc(37% - 8px) calc(18% + 26.8px) with 50% calc(9.9% + 14.74px) / calc(37% - 8px) calc(8.1% + 12.06px), curve to calc(63% + 8px) calc(38% + 10.8px) with calc(37% - 8px) calc(29% + 18px) / calc(63% + 8px) calc(27% + 19.6px), curve to calc(37% - 8px) calc(58% - 5.2px) with calc(63% + 8px) calc(49% + 2px) / calc(37% - 8px) calc(47% + 3.6px), curve to calc(63% + 8px) calc(78% - 21.2px) with calc(37% - 8px) calc(69% - 14px) / calc(63% + 8px) calc(67% - 12.4px), curve to 50% 100% with calc(63% + 8px) calc(90.1% - 9.54px) / 50% calc(87.9% - 11.66px)); offset-anchor: 50% 50%; offset-rotate: 0deg; animation-name: tinker-roll; animation-timing-function: linear; animation-fill-mode: both; animation-timeline: --tinker-run; animation-range: cover 38vh cover calc(100% - 72vh); }
   /* A session lights when the ball has rolled its share of the path: the first stretch and the last are a and b middle
      stretches long, fitted to the original's measured stops against the run's width (1 to 3 thousandths off). */
-  #tinker .tk-session { --tinker-a: calc(.6353 + 135.5 / var(--tinker-run-w-n)); --tinker-b: calc(.7088 + 160 / var(--tinker-run-w-n)); --tinker-stop: calc((var(--i) + var(--tinker-a)) / (var(--n) - 1 + var(--tinker-a) + var(--tinker-b))); animation: tinker-wait linear backwards; animation-timeline: --tinker-run; animation-range: cover 0% cover calc(38vh + (var(--tinker-stop) - .004) * (100% - 110vh)); }
+  #tinker .tk-session { --tinker-a: calc(.6353 + 135.5 / var(--tinker-run-w-n)); --tinker-b: calc(.7088 + 160 / var(--tinker-run-w-n)); --tinker-stop: calc((var(--i) + var(--tinker-a)) / (var(--n) - 1 + var(--tinker-a) + var(--tinker-b))); animation-name: tinker-wait; animation-timing-function: linear; animation-fill-mode: backwards; animation-timeline: --tinker-run; animation-range: cover 0% cover calc(38vh + (var(--tinker-stop) - .004) * (100% - 110vh)); }
   #tinker .tk-date { transition: background-color .35s; }
   #tinker .tk-photo { transition: transform .6s cubic-bezier(.3, 1.5, .5, 1); }
   @container style(--tinker-wait: 1) {
