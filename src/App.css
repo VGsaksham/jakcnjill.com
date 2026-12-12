@@ -1,191 +1,246 @@
-/* Global CSS Variables */
+/* Shared subpage tokens & button adapters aligned with 8B candy palette */
 :root {
-  --primary-color: #44b7c4;
-  --secondary-color: #44b7c4;
-  --accent-color: #44b7c4;
-  --baby-pink: #ffb6c1;
-  --baby-pink-light: #ffe4e1;
-  --baby-pink-dark: #ff8da1;
-  --background-light: #ffffff;
-  --text-dark: #333333;
-  --text-light: #666666;
-  --promo-color: #44b7c4;
-  --success-color: #27ae60;
-  --warning-color: #f39c12;
-  --border-color: #e0e0e0;
-  --shadow-color: rgba(68, 183, 196, 0.1);
-  --pink-shadow: rgba(255, 182, 193, 0.2);
+  --primary-color: var(--color-6);
+  --secondary-color: var(--color-4);
+  --accent-color: var(--color-7);
+  --baby-pink: var(--color-4);
+  --baby-pink-light: var(--color-8);
+  --baby-pink-dark: var(--color-4);
+  --background-light: var(--color-1);
+  --text-dark: var(--color-2);
+  --text-light: #4a433c;
+  --promo-color: var(--color-3);
+  --success-color: var(--color-5);
+  --warning-color: var(--color-7);
+  --border-color: var(--color-8);
+  --shadow-color: rgba(36, 32, 28, 0.08);
+  --pink-shadow: rgba(247, 170, 203, 0.28);
 }
 
-/* Base Styles */
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-body {
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  line-height: 1.6;
-  color: var(--text-dark);
-  background-color: var(--background-light);
-}
-
-.container {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 2rem;
-}
-
-/* Button Styles */
-.btn {
-  display: inline-block;
-  padding: 0.75rem 1.5rem;
-  text-decoration: none;
-  border-radius: 8px;
-  font-weight: 600;
-  text-align: center;
-  transition: all 0.3s ease;
-  border: none;
-  cursor: pointer;
-  font-size: 1rem;
-}
-
-.btn-primary {
-  background: var(--primary-color);
-  color: white;
-  box-shadow: 0 4px 12px rgba(68, 183, 196, 0.3);
-}
-
-.btn-primary:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 6px 20px var(--pink-shadow);
-}
-
-.btn-secondary {
-  background: white;
-  color: var(--primary-color);
-  border: 2px solid var(--primary-color);
-  box-shadow: 0 4px 12px rgba(68, 183, 196, 0.1);
-}
-
-.btn-secondary:hover {
-  background: var(--baby-pink);
-  color: white;
-  transform: translateY(-2px);
-  box-shadow: 0 6px 20px var(--pink-shadow);
-}
-
-.btn-promo {
-  background: white;
-  color: var(--primary-color);
-  font-weight: 700;
-  padding: 1rem 2rem;
-  border-radius: 25px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
-}
-
-.btn-promo:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
-}
-
-/* Main Content */
-.main-content {
-  padding-top: 114px; /* Adjusted for new promo banner + header */
-}
-
-/* App Container */
 .App {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
 }
 
-/* Enhanced Mobile Responsiveness */
-@media (max-width: 768px) {
-  .container {
-    padding: 0 1rem;
-  }
-  
-  .btn {
-    padding: 0.75rem 1.5rem;
-    font-size: 0.95rem;
-    min-height: 44px; /* Touch-friendly minimum height */
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-  }
-  
-  .main-content {
-    padding-top: 100px; /* Adjusted for mobile with new promo banner */
-  }
-  
-  /* Better mobile typography */
-  body {
-    font-size: 16px; /* Prevent zoom on iOS */
-    -webkit-text-size-adjust: 100%;
-    -ms-text-size-adjust: 100%;
-  }
+.main-content {
+  padding-top: 0;
+  flex: 1;
 }
 
-@media (max-width: 480px) {
-  .container {
-    padding: 0 0.75rem;
-  }
-  
-  .btn {
-    padding: 0.875rem 1.25rem;
-    font-size: 0.9rem;
-    border-radius: 12px;
-    font-weight: 600;
-  }
-  
-  .main-content {
-    padding-top: 96px;
-  }
-  
-  /* Enhanced touch targets for small screens */
-  .btn {
-    min-height: 48px;
-    letter-spacing: 0.02em;
-  }
+.container {
+  width: min(100% - 2 * var(--space-3), 1320px);
+  margin: 0 auto;
+  padding: 0;
 }
 
-/* Professional mobile scrollbar */
-@media (max-width: 768px) {
-  ::-webkit-scrollbar {
-    width: 4px;
-  }
-  
-  ::-webkit-scrollbar-track {
-    background: transparent;
-  }
-  
-  ::-webkit-scrollbar-thumb {
-    background: var(--primary-color);
-    border-radius: 2px;
-    opacity: 0.7;
-  }
-  
-  ::-webkit-scrollbar-thumb:hover {
-    opacity: 1;
-  }
+/* Subpage top clearance below floating #navigation */
+.toys-collection,
+.product-details-new,
+.about-page,
+.contact-page {
+  padding-top: clamp(92px, 12vh, 120px);
 }
 
-/* Smooth scrolling for all devices */
-html {
-  scroll-behavior: smooth;
+/* Candy buttons for subpages */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 48px;
+  padding: 0.65rem 1.4rem;
+  text-decoration: none;
+  border-radius: var(--radius-2);
+  font-family: var(--font-1);
+  font-weight: 700;
+  text-align: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+  border: 0;
+  cursor: pointer;
+  font-size: 1rem;
+  line-height: 1.25;
 }
 
-/* Mobile-first focus styles */
-@media (max-width: 768px) {
-  .btn:focus,
-  input:focus,
-  select:focus,
-  textarea:focus {
-    outline: 2px solid var(--primary-color);
-    outline-offset: 2px;
-  }
+.btn-primary {
+  background: var(--color-6);
+  color: var(--color-1);
+  box-shadow: var(--shadow-2);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background: var(--color-1);
+  color: var(--color-2);
+  border: 2px solid var(--color-2);
+}
+
+.btn-secondary:hover {
+  background: var(--color-3);
+  transform: translateY(-2px);
+}
+
+.btn-large {
+  min-height: 54px;
+  padding: 0.85rem 1.8rem;
+}
+
+.btn-full {
+  width: 100%;
+}
+
+/* Override ToysCollection & subpage card aesthetics to match 8B */
+.toys-collection .page-header,
+.about-hero,
+.contact-hero {
+  background: var(--color-3) !important;
+  color: var(--color-2) !important;
+  border-radius: var(--radius-1) !important;
+  padding: clamp(28px, 4vw, 56px) !important;
+  margin-bottom: 2rem !important;
+}
+
+.about-hero,
+.contact-hero {
+  width: min(100% - 2 * var(--space-3), 1320px);
+  margin: 0 auto 2rem !important;
+}
+
+.toys-collection .page-header h1,
+.about-hero h1,
+.contact-hero h1 {
+  color: var(--color-2) !important;
+  font-family: var(--font-1);
+  font-size: clamp(32px, 4.5vw, 60px) !important;
+  line-height: 1.02 !important;
+  letter-spacing: -0.03em;
+}
+
+.toys-collection .page-header p,
+.about-hero p,
+.contact-hero p {
+  color: var(--color-2) !important;
+  font-size: clamp(16px, 1.4vw, 20px) !important;
+  margin-top: 12px;
+}
+
+.toys-collection .collection-controls {
+  background: var(--color-8) !important;
+  border-radius: var(--radius-1) !important;
+  box-shadow: none !important;
+  padding: clamp(20px, 3vw, 34px) !important;
+}
+
+.toys-collection .search-input,
+.toys-collection .sort-select,
+.contact-page .form-group input,
+.contact-page .form-group select,
+.contact-page .form-group textarea {
+  border: 2px solid var(--color-2) !important;
+  border-radius: var(--radius-3) !important;
+  background: var(--color-1) !important;
+  color: var(--color-2) !important;
+}
+
+.toys-collection .filter-btn {
+  border: 2px solid var(--color-2) !important;
+  border-radius: var(--radius-2) !important;
+  background: var(--color-1) !important;
+  color: var(--color-2) !important;
+  font-weight: 600 !important;
+}
+
+.toys-collection .filter-btn:hover {
+  background: var(--color-3) !important;
+}
+
+.toys-collection .filter-btn.active {
+  background: var(--color-6) !important;
+  border-color: var(--color-6) !important;
+  color: var(--color-1) !important;
+}
+
+.toys-collection .product-card {
+  border: 2px solid var(--color-8) !important;
+  border-radius: var(--radius-1) !important;
+  box-shadow: none !important;
+  background: var(--color-1) !important;
+}
+
+.toys-collection .product-card:hover {
+  border-color: var(--color-4) !important;
+  transform: translateY(-4px);
+}
+
+.toys-collection .card-badge {
+  background: var(--color-7) !important;
+  color: var(--color-2) !important;
+  border-radius: var(--radius-2) !important;
+}
+
+.toys-collection .card-image-container {
+  background: var(--color-1) !important;
+}
+
+.product-details-new {
+  background: var(--color-1) !important;
+}
+
+.product-details-new .hero-section {
+  background: var(--color-8) !important;
+  border-radius: var(--radius-1);
+  width: min(100% - 2 * var(--space-3), 1320px);
+  margin: 0 auto 2rem;
+  padding: clamp(24px, 4vw, 52px) 0 !important;
+}
+
+.product-details-new .hero-section::before {
+  display: none;
+}
+
+.product-details-new .main-image-wrapper {
+  border-radius: var(--radius-1);
+  border: 2px solid var(--color-1);
+  padding: 16px;
+}
+
+.product-details-new .get-product-button.primary {
+  background: var(--color-6) !important;
+  color: var(--color-1) !important;
+  border-radius: var(--radius-2) !important;
+  box-shadow: var(--shadow-2) !important;
+}
+
+.product-details-new .cta-section {
+  background: var(--color-4) !important;
+  color: var(--color-2) !important;
+  border-radius: var(--radius-1);
+  width: min(100% - 2 * var(--space-3), 1320px);
+  margin: 2rem auto 0;
+}
+
+.product-details-new .cta-section h2,
+.product-details-new .cta-section p {
+  color: var(--color-2) !important;
+}
+
+.about-page .value-card,
+.contact-page .contact-method,
+.contact-page .form-container,
+.contact-page .faq-item {
+  border: 2px solid var(--color-8) !important;
+  border-radius: var(--radius-1) !important;
+  box-shadow: none !important;
+  background: var(--color-1) !important;
+}
+
+.about-page .section-alt,
+.contact-page .section-alt {
+  background: var(--color-8) !important;
+  border-radius: var(--radius-1);
+  width: min(100% - 2 * var(--space-3), 1320px);
+  margin: 0 auto 2rem;
 }

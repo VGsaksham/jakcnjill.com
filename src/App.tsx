@@ -1,6 +1,7 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import { HelmetProvider } from '@dr.pogodin/react-helmet';
+import './styles/template8b.css';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import ScrollToTop from './components/ScrollToTop';
@@ -13,13 +14,25 @@ import './App.css';
 
 function App() {
   const maintenanceEnabled = process.env.REACT_APP_MAINTENANCE === 'true';
-  const maintenanceMessage = process.env.REACT_APP_MAINTENANCE_MESSAGE || 'The site is temporarily unavailable for maintenance. Please check back soon.';
+  const maintenanceMessage =
+    process.env.REACT_APP_MAINTENANCE_MESSAGE ||
+    'The site is temporarily unavailable for maintenance. Please check back soon.';
 
   if (maintenanceEnabled) {
     return (
-      <div className="App" style={{ display: 'flex', minHeight: '100vh', alignItems: 'center', justifyContent: 'center', padding: '2rem', textAlign: 'center' }}>
+      <div
+        className="App"
+        style={{
+          display: 'flex',
+          minHeight: '100vh',
+          alignItems: 'center',
+          justifyContent: 'center',
+          padding: '2rem',
+          textAlign: 'center'
+        }}
+      >
         <div>
-          <h1>We\'ll be back soon</h1>
+          <h1>We&apos;ll be back soon</h1>
           <p>{maintenanceMessage}</p>
         </div>
       </div>
@@ -32,7 +45,7 @@ function App() {
         <ScrollToTop />
         <div className="App">
           <Header />
-          <main className="main-content">
+          <main id="main" className="main-content">
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/toys" element={<ToysCollection />} />

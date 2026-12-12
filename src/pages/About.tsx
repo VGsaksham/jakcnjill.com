@@ -1,26 +1,30 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Helmet } from '@dr.pogodin/react-helmet';
+import { toys, categories } from '../data/toys';
 import './About.css';
 
 const About: React.FC = () => {
   return (
     <div className="about-page">
       <Helmet>
-        <title>About Jack & Jill Toys - Your Trusted Toy Store in Ludhiana, Punjab Since 1995</title>
-        <meta name="description" content="Learn about Jack & Jill Toys - Ludhiana's trusted toy store since 1995. Discover our story, mission, and commitment to providing quality toys for children in Punjab, India." />
-        <meta name="keywords" content="about Jack and Jill Toys, toy store history Ludhiana, trusted toys Punjab, quality children toys India, toy shop story Ludhiana" />
+        <title>About Jakc &amp; Jill Toys — Ludhiana, Punjab Toy Store</title>
+        <meta
+          name="description"
+          content="Learn about Jakc & Jill Toys in Ludhiana, Punjab — electric 4x4 jeeps, kids sports bikes, baby gear, cradles, walkers and educational toys."
+        />
         <link rel="canonical" href="https://jakcnjill.com/about" />
-        <meta property="og:title" content="About Jack & Jill Toys - Your Trusted Toy Store in Ludhiana, Punjab" />
-        <meta property="og:description" content="Learn about Jack & Jill Toys - Ludhiana's trusted toy store since 1995. Our story, mission, and commitment to quality toys." />
-        <meta property="og:url" content="https://jakcnjill.com/about" />
       </Helmet>
+
       {/* Hero Section */}
       <section className="about-hero">
         <div className="container">
           <div className="hero-content">
-            <h1>About Jack & Jill Toy Shop</h1>
-            <p>Making childhood magical since 1995 with carefully curated toys that spark imagination, creativity, and endless fun!</p>
+            <h1>About Jakc &amp; Jill Toys</h1>
+            <p>
+              Ludhiana&apos;s kids toy &amp; baby gear destination — electric 4&times;4 jeeps, kids bikes, strollers,
+              cradles, walkers and more.
+            </p>
           </div>
         </div>
       </section>
@@ -30,30 +34,26 @@ const About: React.FC = () => {
         <div className="container">
           <div className="story-grid">
             <div className="story-content">
-              <h2>Our Story</h2>
+              <h2>Our Store in Ludhiana</h2>
               <p>
-                Jack & Jill Toy Shop was founded by childhood friends Jack Thompson and Jill Martinez, 
-                who shared a passion for creating magical childhood experiences. What started as a small 
-                local toy store has grown into a beloved destination for families seeking high-quality, 
-                educational, and fun toys.
+                Jakc &amp; Jill Toys serves families across Ludhiana and Punjab with a wide selection of ride-on
+                electric jeeps, battery sports bikes, baby essentials and everyday toys for growing kids.
               </p>
               <p>
-                We believe that play is essential for a child's development. That's why we carefully 
-                select every toy in our collection, ensuring they meet the highest standards of safety, 
-                quality, and educational value. From traditional wooden toys to innovative STEM kits, 
-                we have something special for every child.
+                Every item in our catalog includes recommended age ranges, clear key features and photos so parents can
+                pick the right fit online before visiting us in person.
               </p>
               <p>
-                Today, we're proud to serve families not just in our local community, but around the 
-                world through our online store. Our mission remains the same: to bring joy, learning, 
-                and wonder to children everywhere.
+                We&apos;re open Monday to Sunday from 9:00 AM to 9:00 PM IST, and our team is reachable directly on
+                WhatsApp at +91-98765-43210 for quick availability checks.
               </p>
             </div>
             <div className="story-image">
-              <div className="image-placeholder">
-                <span className="placeholder-icon">🏪</span>
-                <p>Our first store in 1995</p>
-              </div>
+              <img
+                src="/img/hero-toy.jpg"
+                alt="Kids playing with colourful blocks at Jakc & Jill Toys"
+                style={{ width: '100%', borderRadius: 'var(--radius-1)', objectFit: 'cover' }}
+              />
             </div>
           </div>
         </div>
@@ -62,103 +62,62 @@ const About: React.FC = () => {
       {/* Our Values */}
       <section className="section section-alt">
         <div className="container">
-          <h2 className="section-title">Our Values</h2>
+          <h2 className="section-title">What We Focus On</h2>
           <div className="values-grid">
             <div className="value-card">
               <div className="value-icon">🛡️</div>
               <h3>Safety First</h3>
-              <p>Every toy in our collection meets or exceeds international safety standards. We rigorously test all products to ensure they're safe for children to use and enjoy.</p>
+              <p>Clear age recommendations and sturdy builds across ride-ons, bikes and newborn gear.</p>
             </div>
             <div className="value-card">
-              <div className="value-icon">🧠</div>
-              <h3>Educational Value</h3>
-              <p>We believe toys should do more than entertain – they should educate. Our selection includes toys that promote learning, creativity, and cognitive development.</p>
+              <div className="value-icon">🚗</div>
+              <h3>Electric Rideables</h3>
+              <p>4&times;4 electric jeeps, remote-control cars, LED headlights and built-in music systems.</p>
             </div>
             <div className="value-card">
-              <div className="value-icon">🌱</div>
-              <h3>Sustainability</h3>
-              <p>We're committed to environmental responsibility. Many of our toys are made from sustainable materials and eco-friendly manufacturing processes.</p>
+              <div className="value-icon">🚲</div>
+              <h3>Bikes &amp; Scooters</h3>
+              <p>Battery-operated sports bikes and classic scooters built for young riders.</p>
             </div>
             <div className="value-card">
-              <div className="value-icon">❤️</div>
-              <h3>Quality & Durability</h3>
-              <p>We select toys that are built to last. Quality construction means toys can be passed down through generations, creating lasting memories.</p>
+              <div className="value-icon">🍼</div>
+              <h3>Baby Essentials</h3>
+              <p>Co-sleeper bassinets, travel cots, convertible highchairs, walkers and bouncers.</p>
             </div>
             <div className="value-card">
-              <div className="value-icon">🌟</div>
-              <h3>Innovation</h3>
-              <p>We stay at the forefront of toy innovation, bringing you the latest in educational technology and creative play experiences.</p>
+              <div className="value-icon">💬</div>
+              <h3>Direct WhatsApp Help</h3>
+              <p>Tap &ldquo;Get Product&rdquo; on any toy page to message us with the exact model link and photo.</p>
             </div>
             <div className="value-card">
-              <div className="value-icon">👨‍👩‍👧‍👦</div>
-              <h3>Family Focus</h3>
-              <p>We understand that every family is unique. Our diverse selection ensures there's something perfect for every child and every family situation.</p>
+              <div className="value-icon">🏪</div>
+              <h3>Open Every Day</h3>
+              <p>Visit our Ludhiana store any day of the week between 9:00 AM and 9:00 PM IST.</p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Team Section */}
+      {/* Catalog Summary (real counts from src/data/toys.ts) */}
       <section className="section">
         <div className="container">
-          <h2 className="section-title">Meet Our Founders</h2>
-          <div className="team-grid">
-            <div className="team-member">
-              <div className="member-image">
-                <div className="image-placeholder">
-                  <span className="placeholder-icon">👨‍💼</span>
-                </div>
-              </div>
-              <div className="member-info">
-                <h3>Jack Thompson</h3>
-                <p className="member-role">Co-Founder & CEO</p>
-                <p>
-                  Jack brings over 25 years of experience in retail and child development. 
-                  A father of three, he understands firsthand what makes children tick and 
-                  what parents look for in quality toys.
-                </p>
-              </div>
-            </div>
-            <div className="team-member">
-              <div className="member-image">
-                <div className="image-placeholder">
-                  <span className="placeholder-icon">👩‍💼</span>
-                </div>
-              </div>
-              <div className="member-info">
-                <h3>Jill Martinez</h3>
-                <p className="member-role">Co-Founder & Product Director</p>
-                <p>
-                  Jill has a background in early childhood education and toy design. 
-                  She leads our product curation team and ensures every toy meets our 
-                  high standards for safety and educational value.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Stats Section */}
-      <section className="section section-alt">
-        <div className="container">
-          <h2 className="section-title">By the Numbers</h2>
+          <h2 className="section-title">Our Catalog</h2>
           <div className="stats-grid">
             <div className="stat-item">
-              <div className="stat-number">500+</div>
-              <div className="stat-label">Unique Toys</div>
+              <div className="stat-number">{toys.length}</div>
+              <div className="stat-label">Listed Products</div>
             </div>
             <div className="stat-item">
-              <div className="stat-number">50,000+</div>
-              <div className="stat-label">Happy Families</div>
+              <div className="stat-number">{categories.length}</div>
+              <div className="stat-label">Toy Categories</div>
             </div>
             <div className="stat-item">
-              <div className="stat-number">28</div>
-              <div className="stat-label">Years in Business</div>
+              <div className="stat-number">9AM–9PM</div>
+              <div className="stat-label">Open Mon–Sun</div>
             </div>
             <div className="stat-item">
-              <div className="stat-number">99.2%</div>
-              <div className="stat-label">Customer Satisfaction</div>
+              <div className="stat-number">Ludhiana</div>
+              <div className="stat-label">Punjab 141001, India</div>
             </div>
           </div>
         </div>
@@ -168,14 +127,15 @@ const About: React.FC = () => {
       <section className="section">
         <div className="container">
           <div className="cta-content">
-            <h2>Ready to Create Magic?</h2>
-            <p>
-              Explore our carefully curated collection of toys and find the perfect 
-              gift to spark joy and imagination in the children you love.
-            </p>
+            <h2>Explore the Full Toy Collection</h2>
+            <p>Browse electric jeeps, kids bikes and baby gear, or reach out to our Ludhiana store.</p>
             <div className="cta-buttons">
-              <Link to="/toys" className="btn btn-primary">Browse Our Collection</Link>
-              <Link to="/contact" className="btn btn-secondary">Get in Touch</Link>
+              <Link to="/toys" className="btn btn-primary">
+                Browse Our Collection
+              </Link>
+              <Link to="/contact" className="btn btn-secondary">
+                Get in Touch
+              </Link>
             </div>
           </div>
         </div>
@@ -184,4 +144,4 @@ const About: React.FC = () => {
   );
 };
 
-export default About; 
+export default About;

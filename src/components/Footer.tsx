@@ -1,65 +1,95 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
-import './Footer.css';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 
 const Footer: React.FC = () => {
   const currentYear = new Date().getFullYear();
-  
+  const location = useLocation();
+  const navigate = useNavigate();
+
+  const handleSectionLink = (e: React.MouseEvent<HTMLAnchorElement>, sectionId: string) => {
+    e.preventDefault();
+    if (location.pathname === '/') {
+      const el = document.getElementById(sectionId);
+      if (el) el.scrollIntoView({ behavior: 'auto', block: 'start' });
+    } else {
+      navigate(`/#${sectionId}`);
+    }
+  };
+
   return (
-    <footer className="footer">
-      <div className="container">
-        <div className="footer-content">
-          <div className="footer-section">
-            <div className="footer-logo">
-              <h3>Jack & Jill Toy Shop</h3>
-              <p>Making childhood magical, one toy at a time!</p>
-            </div>
-          </div>
-          
-          <div className="footer-section">
-            <h4>Quick Links</h4>
-            <ul className="footer-links">
-              <li><Link to="/">Home</Link></li>
-              <li><Link to="/toys">Toys Collection</Link></li>
-              <li><Link to="/about">About Us</Link></li>
-              <li><Link to="/contact">Contact</Link></li>
+    <footer id="footer" data-8b-section="footer">
+      <div className="ft-in u-wrap">
+        <p className="ft-word" style={{ '--len': 11 } as React.CSSProperties}>
+          jakc &amp; jill
+        </p>
+        <svg
+          className="ft-ribbon"
+          data-8b-motion="wiggle"
+          viewBox="0 0 1200 120"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+          style={
+            {
+              '--wiggle-stroke-dashoffset-from': '1238px',
+              '--wiggle-stroke-dasharray-from': '1237.63px',
+              '--wiggle-stroke-dasharray-to': '1237.63px'
+            } as React.CSSProperties
+          }
+        >
+          <path
+            d="M12 64C120 4 200 4 300 60S480 118 590 62 780 6 890 60 1080 116 1188 52"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="14"
+            strokeLinecap="round"
+            vectorEffect="non-scaling-stroke"
+          />
+        </svg>
+        <div className="ft-row">
+          <nav aria-label="Footer">
+            <ul className="ft-links" data-8b-items>
+              <li>
+                <a className="m-link-2" href="/#shelves" onClick={(e) => handleSectionLink(e, 'shelves')}>
+                  Shelves
+                </a>
+              </li>
+              <li>
+                <Link className="m-link-2" to="/toys">
+                  All Toys
+                </Link>
+              </li>
+              <li>
+                <a className="m-link-2" href="/#hospital" onClick={(e) => handleSectionLink(e, 'hospital')}>
+                  Service Counter
+                </a>
+              </li>
+              <li>
+                <a className="m-link-2" href="/#gifts" onClick={(e) => handleSectionLink(e, 'gifts')}>
+                  How to Order
+                </a>
+              </li>
+              <li>
+                <a className="m-link-2" href="/#faq" onClick={(e) => handleSectionLink(e, 'faq')}>
+                  Questions
+                </a>
+              </li>
+              <li>
+                <Link className="m-link-2" to="/contact">
+                  Contact
+                </Link>
+              </li>
             </ul>
-          </div>
-          
-          <div className="footer-section">
-            <h4>Categories</h4>
-            <ul className="footer-links">
-              <li><a href="/toys?category=cars/rideables">Cars & Rideables</a></li>
-              <li><a href="/toys?category=rakhdi">Rakhdi</a></li>
-              <li><a href="/toys?category=cradles baby toys">Cradles & Baby Toys</a></li>
-              <li><a href="/toys?category=electronics">Electronics</a></li>
-            </ul>
-          </div>
-          
-          <div className="footer-section">
-            <h4>Contact Info</h4>
-            <div className="contact-info">
-              <p>📞 +1 (555) 123-4567</p>
-              <p>✉️ info@jakcnjill.com</p>
-              <p>📍 123 Toy Street, Fun City, FC 12345</p>
-            </div>
-          </div>
-        </div>
-        
-        <div className="footer-bottom">
-          <div className="footer-divider"></div>
-          <div className="footer-bottom-content">
-            <p>&copy; {currentYear} Jack & Jill Toy Shop. All rights reserved.</p>
-            <div className="social-links">
-              <a href="#" aria-label="Facebook">📘</a>
-              <a href="#" aria-label="Instagram">📷</a>
-              <a href="#" aria-label="Twitter">🐦</a>
-            </div>
-          </div>
+          </nav>
+          <p className="m-text-5">
+            &copy; {currentYear} Jakc &amp; Jill Toys &middot; Ludhiana, Punjab 141001 &middot; Design:{' '}
+            <a href="https://8b.com/" style={{ color: 'inherit' }} data-8b-credit>
+              8B
+            </a>
+          </p>
         </div>
       </div>
     </footer>
   );
 };
 
-export default Footer; 
+export default Footer;

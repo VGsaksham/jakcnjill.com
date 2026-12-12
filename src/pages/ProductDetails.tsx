@@ -48,10 +48,7 @@ const ProductDetails: React.FC = () => {
   ).slice(0, 4);
 
   const whatsAppNumbers = [
-    { name: "Sales Team", number: "+91-9876543210", icon: "📞" },
-    { name: "Customer Care", number: "+91-9876543211", icon: "🎧" },
-    { name: "WhatsApp Business", number: "+91-9876543212", icon: "💬" },
-    { name: "Product Specialist", number: "+91-9876543213", icon: "👨‍💼" }
+    { name: "Jakc & Jill Store WhatsApp", number: "+91-9876543210", icon: "💬" }
   ];
 
   const handleWhatsAppClick = (number: string) => {
@@ -118,12 +115,12 @@ const ProductDetails: React.FC = () => {
   return (
     <div className="product-details-new">
       <Helmet>
-        <title>{toy.name} - {category?.name} | Jack & Jill Toys Ludhiana, Punjab</title>
-        <meta name="description" content={`Buy ${toy.name} at Jack & Jill Toys Ludhiana. ${toy.description} Age: ${toy.age}. Premium quality toys for kids in Punjab, India. Best prices guaranteed!`} />
-        <meta name="keywords" content={`${toy.name} Ludhiana, ${category?.name} Punjab, kids toys ${toy.age}, toy shop Ludhiana, Jack Jill toys ${toy.name}, children toys Punjab India`} />
+        <title>{toy.name} - {category?.name} | Jakc &amp; Jill Toys Ludhiana, Punjab</title>
+        <meta name="description" content={`Explore ${toy.name} at Jakc & Jill Toys Ludhiana. ${toy.description} Age: ${toy.age}.`} />
+        <meta name="keywords" content={`${toy.name} Ludhiana, ${category?.name} Punjab, kids toys ${toy.age}, toy shop Ludhiana, Jakc Jill toys ${toy.name}`} />
         <link rel="canonical" href={`https://jakcnjill.com/toy/${toy.id}`} />
-        <meta property="og:title" content={`${toy.name} - Jack & Jill Toys Ludhiana`} />
-        <meta property="og:description" content={`Buy ${toy.name} at Jack & Jill Toys Ludhiana. ${toy.description}`} />
+        <meta property="og:title" content={`${toy.name} - Jakc & Jill Toys Ludhiana`} />
+        <meta property="og:description" content={`Explore ${toy.name} at Jakc & Jill Toys Ludhiana. ${toy.description}`} />
         <meta property="og:url" content={`https://jakcnjill.com/toy/${toy.id}`} />
         <meta property="og:image" content={`https://jakcnjill.com${toy.image}`} />
         <meta property="product:price:amount" content={toy.price.toString()} />
@@ -363,8 +360,8 @@ const ProductDetails: React.FC = () => {
             <h2>Ready to Make Your Child Happy?</h2>
             <p>Visit our store to see these amazing toys in person</p>
             <div className="cta-buttons">
-              <button className="cta-primary">Visit Store</button>
-              <button className="cta-secondary">Contact Us</button>
+              <Link to="/toys" className="cta-primary" style={{ textDecoration: 'none', display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}>Browse All Toys</Link>
+              <Link to="/contact" className="cta-secondary" style={{ textDecoration: 'none', display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}>Contact Us</Link>
             </div>
           </div>
         </div>
